@@ -1,0 +1,56 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #17: \"Hai vinto un iPhone\" dal finto sondaggio Amazon",
+    "slides": [
+      {
+        "titolo": "\"Hai vinto un iPhone\" dal finto sondaggio Amazon",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Ti dicono che sei tra i pochi fortunati. Poi basta rispondere a tre domande facili. E paghi due euro, ma attivi un abbonamento.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi crede ai premi",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Congratulazioni! Sei stato scelto: rispondi a 3 domande e vinci un iPhone, paghi solo la spedizione\" 🎁 È una truffa.\n\nIl sondaggio usa logo e colori di Amazon. Alla fine ti chiedono 1 o 2 euro per la spedizione, ma inserendo la carta attivi un abbonamento che addebita decine di euro ogni mese.\n\nCome difendersi: nessuno regala iPhone con un sondaggio. Chiudi la pagina e, se hai già messo la carta, chiama la banca.\n\n💬 Ti è capitato? Scrivi 1 nei commenti.\n📤 Mandalo a chi crede ai premi.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "amazon",
+      "iphone",
+      "premi",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi Amazon sui finti sondaggi e premi"
+    ],
+    "gancio": "Hai vinto un *iPhone* con un sondaggio Amazon? No.",
+    "reel_titolo": "Truffa #17 · il finto premio",
+    "reel_punti": [
+      "Ti dicono che sei tra i pochi fortunati",
+      "Poi basta rispondere a tre domande facili",
+      "E paghi due euro, ma attivi un abbonamento"
+    ],
+    "reel_icone": [
+      "soldi",
+      "chat",
+      "avviso",
+      "carta"
+    ],
+    "invio": "Ti è capitato? *Scrivi 1* nei commenti",
+    "annuncio": "Ci sono tre segnali, e il terzo frega tutti",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!"
+  },
+  "data_prevista": "2026-12-04"
+}

@@ -1,0 +1,56 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #19: la finta multa da pagare con pagoPA",
+    "slides": [
+      {
+        "titolo": "la finta multa da pagare con pagoPA",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Ti mette fretta con lo sconto se paghi subito. Poi il link sembra pagoPA, ma il sito è falso. E le multe vere arrivano per raccomandata o PEC.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi guida",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Hai una multa non pagata: paga entro 5 giorni con lo sconto\" 🚔 Con un link che sembra pagoPA. È una truffa.\n\nUsano la fretta dello sconto per farti pagare subito su un sito copiato, che si prende i dati della carta.\n\nCome difendersi: le multe vere ti vengono notificate con raccomandata, PEC o nell'app IO. Non pagare mai da un link arrivato per SMS o email.\n\n💬 Ti è arrivata? Scrivi 1 nei commenti.\n📤 Mandalo a chi guida.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "multa",
+      "pagopa",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi PagoPA e Polizia Postale sulle finte multe"
+    ],
+    "gancio": "Ti arriva una *multa* da pagare con un link? Aspetta.",
+    "reel_titolo": "Truffa #19 · la finta multa",
+    "reel_punti": [
+      "Ti mette fretta con lo sconto se paghi subito",
+      "Poi il link sembra pagoPA, ma il sito è falso",
+      "E le multe vere arrivano per raccomandata o PEC"
+    ],
+    "reel_icone": [
+      "soldi",
+      "avviso",
+      "link",
+      "stop"
+    ],
+    "invio": "Ti è arrivata? *Scrivi 1* nei commenti",
+    "annuncio": "Ci sono tre segnali, e il terzo frega tutti",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!"
+  },
+  "data_prevista": "2026-12-06"
+}

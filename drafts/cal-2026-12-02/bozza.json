@@ -1,0 +1,57 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #15: il finto bonus di Natale dell'INPS",
+    "slides": [
+      {
+        "titolo": "il finto bonus di Natale dell'INPS",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Ti promette un bonus di Natale da cento euro. Poi il link ti chiede documenti e dati della carta. E l'INPS non ti chiede mai i dati via SMS.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a mamma e papà",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Hai diritto al bonus di Natale: compila il modulo per riceverlo\" 🎄 È una truffa.\n\nIl messaggio usa il nome dell'INPS e un link a un sito copiato, dove ti chiedono documento, IBAN e dati della carta.\n\nCome difendersi: l'INPS non manda link via SMS per chiederti dati. I bonus veri si controllano solo sul sito ufficiale dell'INPS, entrando con SPID o CIE.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a mamma e papà.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "inps",
+      "bonus",
+      "natale",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi INPS sui messaggi truffa"
+    ],
+    "gancio": "Un SMS dell'*INPS* ti regala un bonus di Natale? Aspetta.",
+    "reel_titolo": "Truffa #15 · il finto bonus",
+    "reel_punti": [
+      "Ti promette un bonus di Natale da cento euro",
+      "Poi il link ti chiede documenti e dati della carta",
+      "E l'INPS non ti chiede mai i dati via SMS"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "link",
+      "stop"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "Ci sono tre segnali, e il terzo frega tutti",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!"
+  },
+  "data_prevista": "2026-12-02"
+}
