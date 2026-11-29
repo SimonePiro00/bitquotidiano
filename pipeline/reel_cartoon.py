@@ -95,8 +95,12 @@ def copione_e_audio(b: dict, seme: str):
     # Invito a seguire (scelto da Simone): segui la pagina per non farti fregare.
     segui = b.get("reel_segui") or "Segui la pagina per non farti fregare!"
     prossima = ""
-    frasi = [f"{pulito(gancio)} {annuncio}."] + [p.rstrip(".") + "." for p in punti] + [f"{pulito(invio)}. {segui}"]
-    parole_scena = [_parole(gancio) + _parole(annuncio)] + [_parole(p) for p in punti] + [_parole(invio) + _parole(segui)]
+    sms = b.get("reel_sms")   # {"mittente", "testo"}: il messaggio truffa mostrato e letto nel primo secondo
+    if sms:
+        annuncio = b.get("annuncio") or ""
+    apertura = (sms["testo"].rstrip(".") + ". " if sms else "") + pulito(gancio) + (f" {annuncio}." if annuncio else "")
+    frasi = [apertura] + [p.rstrip(".") + "." for p in punti] + [f"{pulito(invio)}. {segui}"]
+    parole_scena = [(_parole(sms["testo"]) if sms else []) + _parole(gancio) + _parole(annuncio)] + [_parole(p) for p in punti] + [_parole(invio) + _parole(segui)]
 
     con_voce = voce.disponibile()
     if con_voce:
@@ -153,7 +157,7 @@ def copione_e_audio(b: dict, seme: str):
     audio = np.clip(audio, -1, 1)
 
     copione = {"fps": FPS, "frames": frames, "stile": b.get("reel_stile", "schede"), "serie": serie or "Bit Quotidiano", "titolo": titolo,
-               "gancio": gancio, "annuncio": annuncio, "invio": invio, "segui": segui, "prossima": prossima, "icona_gancio": icone[0],
+               "gancio": gancio, "annuncio": annuncio, "sms": sms, "invio": invio, "segui": segui, "prossima": prossima, "icona_gancio": icone[0],
                "punti": [{"testo": p, "icona": icone[i + 1]} for i, p in enumerate(punti)],
                "scene": scene, "bocca": [round(float(x), 3) for x in bocca]}
     return copione, audio

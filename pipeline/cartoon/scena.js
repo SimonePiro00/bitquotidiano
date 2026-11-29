@@ -381,7 +381,7 @@ function scenaFine(sc, k, t, b) {
 function parseParole(str) { return impagina(str, 10, 1e9).parole.map(w => ({ p: w.p, acc: w.acc })); }
 
 function paroleScena(sc) {
-  if (sc.tipo === "gancio") return parseParole(S.gancio).concat(parseParole(S.annuncio));
+  if (sc.tipo === "gancio") return (S.sms ? parseParole(S.sms.testo) : []).concat(parseParole(S.gancio), parseParole(S.annuncio || ""));
   if (sc.tipo === "punto") return parseParole(S.punti[sc.i].testo).map(w => ({ ...w, acc: w.acc || sc.i === S.punti.length - 1 && false }));
   return parseParole(S.invio).concat(parseParole(S.segui || ""));
 }
@@ -487,7 +487,31 @@ function pannello(rivelati, attivo, k, t, x0, y0, w, sblocco = 1) {
   return out;
 }
 
+/** Notifica SMS finta ma realistica: il messaggio truffa che chi guarda potrebbe aver ricevuto davvero. */
+function notificaSms(k, t) {
+  const m = S.sms, size = 44, x = 60, y = 300, w = 960;
+  const { parole, righe } = impagina(m.testo, size, w - 80, 500);
+  const h = 130 + righe * size * 1.2;
+  const e = easeBack(clamp(k / 0.35));
+  let corpo = "";
+  parole.forEach(p => { corpo += `<text x="${40 + p.x}" y="${120 + p.riga * size * 1.2}" font-size="${size}" font-weight="500" fill="${C.bg}">${esc(p.p)}</text>`; });
+  return { h, svg: `<g transform="translate(${x} ${y - 60 * (1 - e)})" opacity="${clamp(e * 1.4)}">
+    <rect x="6" y="12" width="${w}" height="${h}" rx="36" fill="#000" opacity="0.35"/>
+    <rect width="${w}" height="${h}" rx="36" fill="${C.fg}"/>
+    <circle cx="62" cy="52" r="24" fill="${C.acc}"/><text x="62" y="62" font-size="30" font-weight="700" fill="${C.bg}" text-anchor="middle">✉</text>
+    <text x="104" y="64" font-size="38" font-weight="700" fill="${C.bg}">${esc(m.mittente)}</text>
+    <text x="${w - 40}" y="64" font-size="32" font-weight="500" fill="${C.muted}" text-anchor="end">adesso</text>
+    ${corpo}</g>` };
+}
+
 function palcoGancio(sc, k, t, b) {
+  if (S.sms) {
+    const n = notificaSms(k, t);
+    const tx = testo(S.gancio, 60, 300 + n.h + 130, 96, 960, -1);
+    return `${n.svg}${tx.svg}
+    ${bit({ x: 290, y: 1250, s: 0.72, t, bocca: b, umore: "preoccupato", bs: 150 + 12 * Math.sin(t * 6), bd: 70, tilt: 6 * Math.sin(t * 1.7), guarda: [1, -0.6], squash: 0.02 * Math.sin(t * 6) })}
+    <g transform="translate(730 ${1000 + 10 * Math.sin(t * 3)}) rotate(${-6 + 4 * Math.sin(t * 2.5)}) scale(0.62)">${icona(S.icona_gancio, t)}</g>`;
+  }
   const tx = testo(S.gancio, 60, 450, 80, 960, -1);
   const pop = 1 + 0.1 * Math.sin(t * 8);
   return `${tx.svg}
