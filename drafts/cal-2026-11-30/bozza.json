@@ -1,0 +1,62 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #13: il finto pedaggio non pagato",
+    "slides": [
+      {
+        "titolo": "il finto pedaggio non pagato",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Ti chiede pochi euro, così paghi senza pensarci. Poi il link ti chiede tutti i dati della carta. E i pedaggi veri si controllano solo nell'app.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi viaggia in autostrada",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Hai un pedaggio non pagato: paga 2,40 € entro oggi per evitare la sanzione\" 🚗 È una truffa.\n\nL'importo è piccolo apposta: paghi senza pensarci. Ma il link porta su un sito copiato che si prende tutti i dati della carta.\n\nCome difendersi: non cliccare. Controlla i pedaggi solo dall'app o dal sito ufficiale di Autostrade o del tuo Telepass, entrando tu.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a chi viaggia in autostrada.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "sms",
+      "pedaggio",
+      "autostrade",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi di Autostrade per l'Italia e Telepass sugli SMS falsi"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #13 · il finto pedaggio",
+    "reel_punti": [
+      "Falso! Ti chiede pochi euro per farti pagare",
+      "Ma il link vuole tutti i dati della carta",
+      "I pedaggi veri si controllano solo nell'app"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "carta",
+      "stop"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Autostrade",
+      "testo": "Hai un pedaggio non pagato di 4,90 euro. Paga entro oggi per evitare la sanzione.",
+      "link": "autostrade-pedaggi.info",
+      "voce": "Hai un pedaggio non pagato di quattro euro e novanta. Paga entro oggi per evitare la sanzione."
+    }
+  },
+  "data_prevista": "2026-11-30"
+}

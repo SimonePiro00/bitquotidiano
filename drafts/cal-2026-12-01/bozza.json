@@ -1,0 +1,61 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #14: il finto Netflix \"pagamento rifiutato\"",
+    "slides": [
+      {
+        "titolo": "il finto Netflix \"pagamento rifiutato\"",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Ti dice che l'abbonamento sta per essere sospeso. Poi il link apre una pagina identica a Netflix. E Netflix non ti chiede mai la carta via messaggio.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha Netflix",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo pagamento è stato rifiutato, aggiorna i dati o l'account verrà sospeso\" 📺 È una truffa.\n\nIl link apre una pagina identica a quella di Netflix: logo, colori, tutto. Lì ti chiedono la carta, e i soldi finiscono a loro.\n\nCome difendersi: non cliccare. Apri tu l'app o il sito di Netflix e guarda in Account se c'è davvero un problema.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a chi ha Netflix.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "netflix",
+      "phishing",
+      "email",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Centro assistenza Netflix sui messaggi di phishing"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #14 · il finto Netflix",
+    "reel_punti": [
+      "Falso! Ti mette fretta con la sospensione",
+      "E il link apre una copia identica di Netflix",
+      "Netflix non chiede mai la carta via messaggio"
+    ],
+    "reel_icone": [
+      "avviso",
+      "stop",
+      "link",
+      "carta"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Netflix",
+      "testo": "Il tuo pagamento è stato rifiutato. Aggiorna la carta o l'account verrà sospeso.",
+      "link": "netflix-account-help.com"
+    }
+  },
+  "data_prevista": "2026-12-01"
+}
