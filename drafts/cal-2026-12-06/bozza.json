@@ -33,12 +33,12 @@
     "da_verificare": [
       "Avvisi PagoPA e Polizia Postale sulle finte multe"
     ],
-    "gancio": "Ti arriva una *multa* da pagare con un link? Aspetta.",
+    "gancio": "*Vero o falso?*",
     "reel_titolo": "Truffa #19 · la finta multa",
     "reel_punti": [
-      "Ti mette fretta con lo sconto se paghi subito",
-      "Poi il link sembra pagoPA, ma il sito è falso",
-      "E le multe vere arrivano per raccomandata o PEC"
+      "Falso! Ti mette fretta con lo sconto",
+      "E il sito sembra pagoPA, ma è falso",
+      "Le multe vere arrivano per raccomandata o PEC"
     ],
     "reel_icone": [
       "soldi",
@@ -47,10 +47,15 @@
       "stop"
     ],
     "invio": "Ti è arrivata? *Scrivi 1* nei commenti",
-    "annuncio": "Ci sono tre segnali, e il terzo frega tutti",
+    "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
-    "reel_segui": "E segui la pagina per non farti fregare!"
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "pagoPA",
+      "testo": "Hai una multa da 87 euro. Paga entro oggi e risparmi il 30%.",
+      "link": "pagopa-multe.online"
+    }
   },
   "data_prevista": "2026-12-06"
 }

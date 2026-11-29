@@ -33,12 +33,12 @@
     "da_verificare": [
       "Centro assistenza Netflix sui messaggi di phishing"
     ],
-    "gancio": "*Netflix* ti scrive che il pagamento è rifiutato? Occhio.",
+    "gancio": "*Vero o falso?*",
     "reel_titolo": "Truffa #14 · il finto Netflix",
     "reel_punti": [
-      "Ti dice che l'abbonamento sta per essere sospeso",
-      "Poi il link apre una pagina identica a Netflix",
-      "E Netflix non ti chiede mai la carta via messaggio"
+      "Falso! Ti mette fretta con la sospensione",
+      "E il link apre una copia identica di Netflix",
+      "Netflix non chiede mai la carta via messaggio"
     ],
     "reel_icone": [
       "avviso",
@@ -47,10 +47,15 @@
       "carta"
     ],
     "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
-    "annuncio": "Ci sono tre segnali, e il terzo frega tutti",
+    "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
-    "reel_segui": "E segui la pagina per non farti fregare!"
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Netflix",
+      "testo": "Il tuo pagamento è stato rifiutato. Aggiorna la carta o l'account verrà sospeso.",
+      "link": "netflix-account-help.com"
+    }
   },
   "data_prevista": "2026-12-01"
 }

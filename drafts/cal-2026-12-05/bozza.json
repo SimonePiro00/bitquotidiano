@@ -33,12 +33,12 @@
     "da_verificare": [
       "Centro sicurezza PayPal sulle email false"
     ],
-    "gancio": "*PayPal* ti dice che hai un pagamento in sospeso? Occhio.",
+    "gancio": "*Vero o falso?*",
     "reel_titolo": "Truffa #18 · il finto PayPal",
     "reel_punti": [
-      "Ti scrive che hai un pagamento bloccato",
-      "Poi il link ti porta su una copia del sito",
-      "E gli avvisi veri li trovi solo dentro l'app PayPal"
+      "Falso! Ti spaventa con un pagamento bloccato",
+      "E il link è una copia del sito",
+      "Gli avvisi veri sono solo nell'app PayPal"
     ],
     "reel_icone": [
       "soldi",
@@ -47,10 +47,15 @@
       "lucchetto"
     ],
     "invio": "Ti è arrivata? *Scrivi 1* nei commenti",
-    "annuncio": "Ci sono tre segnali, e il terzo frega tutti",
+    "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
-    "reel_segui": "E segui la pagina per non farti fregare!"
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "PayPal",
+      "testo": "Hai un pagamento in sospeso di 189 euro. Accedi per sbloccarlo.",
+      "link": "paypal-sicurezza.org"
+    }
   },
   "data_prevista": "2026-12-05"
 }
