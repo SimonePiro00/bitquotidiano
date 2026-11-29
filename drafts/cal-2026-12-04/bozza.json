@@ -54,7 +54,9 @@
     "reel_sms": {
       "mittente": "Amazon Premi",
       "testo": "Sei stato scelto per vincere un iPhone 17! Rispondi a 3 domande.",
-      "link": "amazon-premio-clienti.com"
+      "link": "amazon-premio-clienti.com",
+      "mittente_voce": "Amazon",
+      "voce": "Sei stato scelto per vincere un iPhone diciassette! Rispondi a tre domande."
     }
   },
   "data_prevista": "2026-12-04"

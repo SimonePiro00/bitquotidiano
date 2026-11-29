@@ -54,7 +54,8 @@
     "reel_sms": {
       "mittente": "Booking.com",
       "testo": "La tua prenotazione verrà cancellata. Riconferma la carta entro 24 ore.",
-      "link": "booking-conferma.net"
+      "link": "booking-conferma.net",
+      "mittente_voce": "Booking"
     }
   },
   "data_prevista": "2026-12-03"

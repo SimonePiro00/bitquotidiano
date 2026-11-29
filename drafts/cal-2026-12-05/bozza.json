@@ -54,7 +54,8 @@
     "reel_sms": {
       "mittente": "PayPal",
       "testo": "Hai un pagamento in sospeso di 189 euro. Accedi per sbloccarlo.",
-      "link": "paypal-sicurezza.org"
+      "link": "paypal-sicurezza.org",
+      "voce": "Hai un pagamento in sospeso di centottantanove euro. Accedi per sbloccarlo."
     }
   },
   "data_prevista": "2026-12-05"

@@ -54,7 +54,8 @@
     "reel_sms": {
       "mittente": "Autostrade",
       "testo": "Hai un pedaggio non pagato di 4,90 euro. Paga entro oggi per evitare la sanzione.",
-      "link": "autostrade-pedaggi.info"
+      "link": "autostrade-pedaggi.info",
+      "voce": "Hai un pedaggio non pagato di quattro euro e novanta. Paga entro oggi per evitare la sanzione."
     }
   },
   "data_prevista": "2026-11-30"

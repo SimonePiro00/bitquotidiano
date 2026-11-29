@@ -74,6 +74,14 @@ def _effetto(tipo: str, rate=voce.RATE) -> np.ndarray:
             tempo += max(0.03, 0.09 - colpo * 0.006)
             colpo += 1
         return out
+    if tipo == "sms":   # suono di notifica del telefono: due note brevi e squillanti
+        out = np.zeros(int(0.45 * rate), dtype=np.float32)
+        for k, (f0, da) in enumerate([(1568, 0.0), (2093, 0.13)]):
+            t = np.arange(int(0.3 * rate)) / rate
+            nota = (np.sin(2 * np.pi * f0 * t) + 0.3 * np.sin(2 * np.pi * 2 * f0 * t)) * np.exp(-t * 14) * 0.5
+            i0 = int(da * rate)
+            out[i0:i0 + t.size] += nota[:out.size - i0].astype(np.float32)
+        return out
     if tipo == "ding":
         n = int(0.6 * rate)
         t = np.arange(n) / rate
@@ -98,9 +106,11 @@ def copione_e_audio(b: dict, seme: str):
     sms = b.get("reel_sms")   # {"mittente", "testo"}: il messaggio truffa mostrato e letto nel primo secondo
     if sms:
         annuncio = b.get("annuncio") or ""
-    apertura = (sms["testo"].rstrip(".") + ". " if sms else "") + pulito(gancio) + (f" {annuncio}." if annuncio else "")
+        # Detto a voce: "Nuovo messaggio da <marchio>." + il testo (campo "voce" per leggere bene cifre e nomi).
+        sms = dict(sms, detto=f"Nuovo messaggio da {sms.get('mittente_voce') or sms['mittente']}. {sms.get('voce') or sms['testo']}")
+    apertura = (sms["detto"].rstrip(".") + ". " if sms else "") + pulito(gancio) + (f" {annuncio}." if annuncio else "")
     frasi = [apertura] + [p.rstrip(".") + "." for p in punti] + [f"{pulito(invio)}. {segui}"]
-    parole_scena = [(_parole(sms["testo"]) if sms else []) + _parole(gancio) + _parole(annuncio)] + [_parole(p) for p in punti] + [_parole(invio) + _parole(segui)]
+    parole_scena = [(_parole(sms["detto"]) if sms else []) + _parole(gancio) + _parole(annuncio)] + [_parole(p) for p in punti] + [_parole(invio) + _parole(segui)]
 
     con_voce = voce.disponibile()
     if con_voce:
@@ -112,7 +122,7 @@ def copione_e_audio(b: dict, seme: str):
     scene, inizio = [], 0
     tipi = ["gancio"] + ["punto"] * len(punti) + ["fine"]
     for i, (tipo, a) in enumerate(zip(tipi, parlato)):
-        attacco = 0 if i == 0 else int(TRANSIZIONE * FPS * 0.6)   # la voce parte quando la banda è passata
+        attacco = (int(0.5 * FPS) if sms else 0) if i == 0 else int(TRANSIZIONE * FPS * 0.6)   # con l'SMS: prima il suono di notifica   # la voce parte quando la banda è passata
         sospensione = int(SOSPENSE * FPS) if tipo == "punto" and i == len(punti) else 0
         attacco += sospensione
         dur_voce = int(np.ceil(a.size / voce.RATE * FPS))
@@ -146,7 +156,7 @@ def copione_e_audio(b: dict, seme: str):
         elif sc["tipo"] != "gancio":
             effetti = [("whoosh", sc["da"] / FPS - 0.1), ("pop", sc["da"] / FPS + 0.15)]
         else:
-            effetti = []
+            effetti = [("sms", 0.0)] if sms else []
         for nome, quando in effetti:
             e = _effetto(nome)
             j = max(0, int(quando * voce.RATE))
