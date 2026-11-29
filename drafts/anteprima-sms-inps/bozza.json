@@ -34,12 +34,12 @@
     "da_verificare": [
       "Avvisi INPS sui messaggi truffa"
     ],
-    "gancio": "*Vero o falso?* Guarda bene.",
+    "gancio": "*Vero o falso?*",
     "reel_titolo": "Truffa #15 · il finto bonus",
     "reel_punti": [
-      "Falso! L'INPS non regala bonus via SMS",
-      "E il link non è un sito dell'INPS",
-      "Poi ti chiede documenti e dati della carta"
+      "Falso! L'INPS non manda bonus via SMS",
+      "E quel link non è dell'INPS",
+      "Vuole solo i dati della tua carta"
     ],
     "reel_icone": [
       "soldi",
@@ -54,7 +54,8 @@
     "reel_segui": "E segui la pagina per non farti fregare!",
     "reel_sms": {
       "mittente": "INPS",
-      "testo": "Hai diritto al bonus Natale di 100 euro. Richiedilo entro oggi su inps-bonus-natale.info"
+      "testo": "Hai diritto al bonus Natale di 100 euro. Richiedilo entro oggi.",
+      "link": "inps-bonus-natale.info"
     }
   },
   "data_prevista": null

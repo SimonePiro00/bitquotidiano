@@ -491,7 +491,7 @@ function pannello(rivelati, attivo, k, t, x0, y0, w, sblocco = 1) {
 function notificaSms(k, t) {
   const m = S.sms, size = 44, x = 60, y = 300, w = 960;
   const { parole, righe } = impagina(m.testo, size, w - 80, 500);
-  const h = 130 + righe * size * 1.2;
+  const h = 130 + (righe + (m.link ? 1 : 0)) * size * 1.2;
   const e = easeBack(clamp(k / 0.35));
   let corpo = "";
   parole.forEach(p => { corpo += `<text x="${40 + p.x}" y="${120 + p.riga * size * 1.2}" font-size="${size}" font-weight="500" fill="${C.bg}">${esc(p.p)}</text>`; });
@@ -501,7 +501,7 @@ function notificaSms(k, t) {
     <circle cx="62" cy="52" r="24" fill="${C.acc}"/><text x="62" y="62" font-size="30" font-weight="700" fill="${C.bg}" text-anchor="middle">✉</text>
     <text x="104" y="64" font-size="38" font-weight="700" fill="${C.bg}">${esc(m.mittente)}</text>
     <text x="${w - 40}" y="64" font-size="32" font-weight="500" fill="${C.muted}" text-anchor="end">adesso</text>
-    ${corpo}</g>` };
+    ${corpo}${m.link ? `<text x="40" y="${120 + righe * size * 1.2}" font-size="${size}" font-weight="700" fill="#1A5FD0" text-decoration="underline">${esc(m.link)}</text>` : ""}</g>` };
 }
 
 function palcoGancio(sc, k, t, b) {
