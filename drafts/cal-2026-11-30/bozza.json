@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #13: il finto pedaggio non pagato",
@@ -58,5 +58,7 @@
       "voce": "Hai un pedaggio non pagato di quattro euro e novanta. Paga entro oggi per evitare la sanzione."
     }
   },
-  "data_prevista": "2026-11-30"
+  "data_prevista": "2026-11-30",
+  "media_id": "17999437992018705",
+  "reel_id": "17999437992018705"
 }
