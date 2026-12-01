@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #14: il finto Netflix \"pagamento rifiutato\"",
@@ -57,5 +57,7 @@
       "link": "netflix-account-help.com"
     }
   },
-  "data_prevista": "2026-12-01"
+  "data_prevista": "2026-12-01",
+  "media_id": "18081747875755452",
+  "reel_id": "18081747875755452"
 }
