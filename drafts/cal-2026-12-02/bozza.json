@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #15: il finto bonus di Natale dell'INPS",
@@ -58,5 +58,7 @@
       "link": "inps-bonus-natale.info"
     }
   },
-  "data_prevista": "2026-12-02"
+  "data_prevista": "2026-12-02",
+  "media_id": "18081281279727374",
+  "reel_id": "18081281279727374"
 }
