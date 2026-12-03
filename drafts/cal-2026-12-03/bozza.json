@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #16: il finto messaggio di Booking",
@@ -58,5 +58,7 @@
       "mittente_voce": "Booking"
     }
   },
-  "data_prevista": "2026-12-03"
+  "data_prevista": "2026-12-03",
+  "media_id": "17973719676195501",
+  "reel_id": "17973719676195501"
 }
