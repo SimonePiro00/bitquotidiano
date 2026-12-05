@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #18: il finto PayPal \"pagamento in sospeso\"",
@@ -58,5 +58,7 @@
       "voce": "Hai un pagamento in sospeso di centottantanove euro. Accedi per sbloccarlo."
     }
   },
-  "data_prevista": "2026-12-05"
+  "data_prevista": "2026-12-05",
+  "media_id": "17875555854646295",
+  "reel_id": "17875555854646295"
 }
