@@ -381,7 +381,7 @@ function scenaFine(sc, k, t, b) {
 function parseParole(str) { return impagina(str, 10, 1e9).parole.map(w => ({ p: w.p, acc: w.acc })); }
 
 function paroleScena(sc) {
-  if (sc.tipo === "gancio") return (S.sms ? parseParole(S.sms.detto || S.sms.testo) : []).concat(parseParole(S.gancio), parseParole(S.annuncio || ""));
+  if (sc.tipo === "gancio") return (S.sms ? parseParole(S.sms.detto || S.sms.testo) : []).concat(parseParole(S.gancio), S.sms && S.sms.dopo ? parseParole(S.sms.dopo) : [], parseParole(S.annuncio || ""));
   if (sc.tipo === "punto") return parseParole(S.punti[sc.i].testo).map(w => ({ ...w, acc: w.acc || sc.i === S.punti.length - 1 && false }));
   return parseParole(S.invio).concat(parseParole(S.segui || ""));
 }
