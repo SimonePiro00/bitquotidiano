@@ -1,0 +1,65 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #21: il finto buono spesa Esselunga di Natale",
+    "slides": [
+      {
+        "titolo": "il finto buono spesa Esselunga di Natale",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Nessun supermercato regala 500 euro. Te lo fanno girare su WhatsApp per sembrare vero. Alla fine vuole i tuoi dati e la carta.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi fa la spesa per la famiglia",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Per Natale regaliamo un buono spesa da 500 euro\" 🛒 Gira su WhatsApp con il nome Esselunga. È una truffa.\n\nTi fanno rispondere a qualche domanda facile, poi ti chiedono di inoltrarlo agli amici e di inserire i tuoi dati e la carta.\n\nCome difendersi: le promozioni vere sono solo sul sito e nell'app ufficiale del supermercato. Non inoltrare il messaggio.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a chi fa la spesa per la famiglia.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "esselunga",
+      "buonospesa",
+      "whatsapp",
+      "natale",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi Esselunga sui falsi buoni spesa su WhatsApp"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #21 · il finto buono Esselunga",
+    "reel_punti": [
+      "Falso! Nessun supermercato regala 500 euro",
+      "Te lo fanno girare su WhatsApp per sembrare vero",
+      "Alla fine vuole i tuoi dati e la carta"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "chat",
+      "carta"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "Ogni sera alle 20 una truffa nuova: segui per non cascarci",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Esselunga",
+      "testo": "Per Natale regaliamo un buono spesa da 500 euro! Rispondi a 3 domande.",
+      "link": "esselunga-natale.shop",
+      "voce": "Per Natale regaliamo un buono spesa da cinquecento euro! Rispondi a tre domande.",
+      "chiave": "Per Natale regaliamo un buono spesa da cinquecento euro"
+    },
+    "reel_bollino": true
+  },
+  "data_prevista": "2026-12-08"
+}

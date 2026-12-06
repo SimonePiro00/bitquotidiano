@@ -1,0 +1,65 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #25: il finto avviso di Instagram sull'account",
+    "slides": [
+      {
+        "titolo": "il finto avviso di Instagram sull'account",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Ti spaventa per farti agire subito. Poi il modulo ti chiede la password. Gli avvisi veri sono solo nell'app.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha una pagina Instagram",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo account verrà disattivato, fai ricorso entro 24 ore\" ⚠️ Sembra Instagram. È una truffa.\n\nIl modulo del \"ricorso\" ti chiede la password: così ti rubano il profilo e lo usano per truffare i tuoi amici.\n\nCome difendersi: gli avvisi veri li trovi in Impostazioni > Centro gestione account > Email da Instagram. Attiva l'autenticazione a due fattori.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a chi ha una pagina Instagram.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "instagram",
+      "account",
+      "password",
+      "phishing",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Centro assistenza Instagram: email e messaggi falsi"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #25 · il finto avviso Instagram",
+    "reel_punti": [
+      "Falso! Ti spaventa per farti agire subito",
+      "Poi il modulo ti chiede la password",
+      "Gli avvisi veri sono solo nell'app"
+    ],
+    "reel_icone": [
+      "avviso",
+      "avviso",
+      "lucchetto",
+      "stop"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "Ogni sera alle 20 una truffa nuova: segui per non cascarci",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Instagram",
+      "testo": "Il tuo account verrà disattivato per violazione del copyright. Fai ricorso entro 24 ore.",
+      "link": "instagram-ricorso-help.com",
+      "voce": "Il tuo account verrà disattivato per violazione del copyright. Fai ricorso entro ventiquattro ore.",
+      "chiave": "Il tuo account verrà disattivato, fai ricorso entro ventiquattro ore"
+    },
+    "reel_bollino": true
+  },
+  "data_prevista": "2026-12-12"
+}

@@ -1,0 +1,65 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #23: il finto bollo auto non pagato",
+    "slides": [
+      {
+        "titolo": "il finto bollo auto non pagato",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Ti mette fretta con la scadenza. E il link non è il sito dell'ACI. Il bollo lo controlli sul sito ufficiale.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha la macchina",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Risulta un bollo auto non pagato, regolarizza entro oggi\" 🚗 Sembra l'ACI. È una truffa.\n\nTi spaventano con una sanzione e ti mandano su un sito copiato per prenderti i dati della carta.\n\nCome difendersi: controlla il bollo solo sul sito ufficiale dell'ACI o della tua Regione, oppure nell'app IO. Non pagare da un link.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a chi ha la macchina.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "bollo",
+      "auto",
+      "aci",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi ACI sui falsi SMS del bollo auto"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #23 · il finto bollo auto",
+    "reel_punti": [
+      "Falso! Ti mette fretta con la scadenza",
+      "E il link non è il sito dell'ACI",
+      "Il bollo lo controlli sul sito ufficiale"
+    ],
+    "reel_icone": [
+      "avviso",
+      "avviso",
+      "link",
+      "stop"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "Ogni sera alle 20 una truffa nuova: segui per non cascarci",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "ACI",
+      "testo": "Risulta un bollo auto non pagato di 142 euro. Regolarizza entro oggi.",
+      "link": "aci-bollo-online.net",
+      "voce": "Risulta un bollo auto non pagato di centoquarantadue euro. Regolarizza entro oggi.",
+      "chiave": "Risulta un bollo auto non pagato, regolarizza entro oggi"
+    },
+    "reel_bollino": true
+  },
+  "data_prevista": "2026-12-10"
+}

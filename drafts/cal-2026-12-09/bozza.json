@@ -1,0 +1,65 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #22: la finta tessera sanitaria scaduta",
+    "slides": [
+      {
+        "titolo": "la finta tessera sanitaria scaduta",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! La tessera nuova arriva a casa da sola. E non serve pagare niente per averla. Il link vuole solo i tuoi dati e la carta.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a i tuoi genitori",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"La tua tessera sanitaria è scaduta, richiedi la nuova\" 💳 Sembra il Ministero della Salute. È una truffa.\n\nIl link porta a un sito copiato che chiede dati personali e pochi euro di spedizione per la carta nuova.\n\nCome difendersi: la tessera sanitaria nuova ti arriva a casa per posta, gratis e senza chiederla. Non cliccare.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a i tuoi genitori.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "tesserasanitaria",
+      "sms",
+      "salute",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi Ministero della Salute / Agenzia Entrate sui falsi SMS della tessera sanitaria"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #22 · la finta tessera sanitaria",
+    "reel_punti": [
+      "Falso! La tessera nuova arriva a casa da sola",
+      "E non serve pagare niente per averla",
+      "Il link vuole solo i tuoi dati e la carta"
+    ],
+    "reel_icone": [
+      "avviso",
+      "pacco",
+      "soldi",
+      "link"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "Ogni sera alle 20 una truffa nuova: segui per non cascarci",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Min. Salute",
+      "testo": "La tua tessera sanitaria è scaduta. Richiedi la nuova entro 48 ore.",
+      "link": "tessera-sanitaria-rinnovo.it",
+      "voce": "La tua tessera sanitaria è scaduta. Richiedi la nuova entro quarantotto ore.",
+      "chiave": "La tua tessera sanitaria è scaduta, richiedi la nuova",
+      "apertura": "Nuovo messaggio dal Ministero della Salute."
+    },
+    "reel_bollino": true
+  },
+  "data_prevista": "2026-12-09"
+}
