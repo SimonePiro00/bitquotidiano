@@ -57,7 +57,7 @@
       "link": "tessera-sanitaria-rinnovo.it",
       "voce": "La tua tessera sanitaria è scaduta. Richiedi la nuova entro quarantotto ore.",
       "chiave": "La tua tessera sanitaria è scaduta, richiedi la nuova",
-      "mittente_voce": "Ministero della Salute"
+      "apertura": "Nuovo messaggio dal Ministero della Salute."
     },
     "reel_bollino": true
   },

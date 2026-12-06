@@ -107,7 +107,7 @@ def copione_e_audio(b: dict, seme: str):
     if sms:
         annuncio = b.get("annuncio") or ""
         # Detto a voce: "Nuovo messaggio da <marchio>." + il testo (campo "voce" per leggere bene cifre e nomi).
-        da = f"Nuovo messaggio da {sms.get('mittente_voce') or sms['mittente']}."
+        da = sms.get("apertura") or f"Nuovo messaggio da {sms.get('mittente_voce') or sms['mittente']}."   # "apertura" per i nomi con l'articolo ("dal Ministero")
         if sms.get("chiave"):   # gancio veloce: subito la domanda, poi solo la frase chiave del messaggio
             sms = dict(sms, detto=da, dopo=sms["chiave"].rstrip(".") + ".")
         else:
