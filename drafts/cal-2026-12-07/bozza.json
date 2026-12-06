@@ -1,0 +1,64 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #20: i finti punti TIM in scadenza",
+    "slides": [
+      {
+        "titolo": "i finti punti TIM in scadenza",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Ti mette fretta con la scadenza. Poi per il premio chiede i dati della carta. I punti veri li vedi solo nell'app MyTIM.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha una SIM TIM",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"I tuoi punti scadono oggi, riscatta il premio\" 🎁 Sembra un regalo di TIM. È una truffa.\n\nTi fanno scegliere un premio e poi ti chiedono pochi euro di spedizione: in realtà vogliono i dati della tua carta.\n\nCome difendersi: controlla punti e premi solo nell'app MyTIM o sul sito ufficiale, mai da un link arrivato per SMS.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a chi ha una SIM TIM.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "tim",
+      "punti",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi TIM sugli SMS falsi dei punti in scadenza"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #20 · i finti punti TIM",
+    "reel_punti": [
+      "Falso! Ti mette fretta con la scadenza",
+      "Poi per il premio chiede i dati della carta",
+      "I punti veri li vedi solo nell'app MyTIM"
+    ],
+    "reel_icone": [
+      "soldi",
+      "avviso",
+      "carta",
+      "stop"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "Ogni sera alle 20 una truffa nuova: segui per non cascarci",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "TIM",
+      "testo": "I tuoi 2.450 punti scadono oggi! Riscatta subito il tuo premio.",
+      "link": "tim-premi-punti.com",
+      "voce": "I tuoi duemilaquattrocentocinquanta punti scadono oggi! Riscatta subito il tuo premio.",
+      "chiave": "I tuoi punti scadono oggi, riscatta subito il premio"
+    },
+    "reel_bollino": true
+  },
+  "data_prevista": "2026-12-07"
+}

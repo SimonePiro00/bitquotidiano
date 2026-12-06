@@ -1,0 +1,64 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #24: il finto allarme Nexi sulla carta",
+    "slides": [
+      {
+        "titolo": "il finto allarme Nexi sulla carta",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Il numero è quello dei truffatori. Poi al telefono ti chiedono i codici. E la banca vera non ti chiede mai i codici.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi usa la carta per i regali",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Pagamento sospetto sulla tua carta: se non sei tu chiama subito\" 📞 Sembra Nexi. È una truffa.\n\nIl numero nel messaggio è quello dei truffatori: al telefono un finto operatore ti chiede i codici per \"bloccare\" il pagamento, e così lo fai partire tu.\n\nCome difendersi: chiama solo il numero scritto sul retro della tua carta. Nessuno ti chiederà mai i codici.\n\n💬 Ti è arrivato? Scrivi 1 nei commenti.\n📤 Mandalo a chi usa la carta per i regali.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "nexi",
+      "carta",
+      "sms",
+      "banca",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi Nexi sugli SMS falsi di pagamento sospetto"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #24 · il finto Nexi",
+    "reel_punti": [
+      "Falso! Il numero è quello dei truffatori",
+      "Poi al telefono ti chiedono i codici",
+      "E la banca vera non ti chiede mai i codici"
+    ],
+    "reel_icone": [
+      "carta",
+      "telefono",
+      "lucchetto",
+      "stop"
+    ],
+    "invio": "Ti è arrivato? *Scrivi 1* nei commenti",
+    "annuncio": "Ogni sera alle 20 una truffa nuova: segui per non cascarci",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Nexi",
+      "testo": "Pagamento sospetto di 499 euro sulla tua carta. Se non sei tu, chiama subito il numero verde.",
+      "voce": "Pagamento sospetto di quattrocentonovantanove euro sulla tua carta. Se non sei tu, chiama subito.",
+      "chiave": "Pagamento sospetto sulla tua carta, se non sei tu chiama subito"
+    },
+    "reel_bollino": true
+  },
+  "data_prevista": "2026-12-11"
+}
