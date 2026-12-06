@@ -574,6 +574,19 @@ function palcoFine(sc, k, t, b) {
     ${bit({ x: 330, y: 1260 - 60 * salto, s: 0.6, t, bocca: b, umore: "felice", bs: 165 + 18 * Math.sin(t * 12), bd: 150, tilt: -6, guarda: [1, -1],
            squash: salto < 0.15 ? 0.07 : -0.03, piedi: salto })}`;
 }
+/** Bollino fisso "Segui": resta sullo schermo per tutto il Reel (tranne il finale, che ha già il suo invito). */
+function bollinoSegui(t) {
+  const testo = "Segui @bitquotidiano.it", size = 36, w = larghezza(testo, size) + 110, h = 70;
+  const x = W - 50 - w, y = 1230, pop = 1 + 0.04 * Math.max(0, Math.sin(t * 4)) ;
+  return `<g transform="translate(${x + w / 2} ${y + h / 2}) scale(${pop}) translate(${-w / 2} ${-h / 2})">
+    <rect x="4" y="8" width="${w}" height="${h}" rx="${h / 2}" fill="#000" opacity="0.3"/>
+    <rect width="${w}" height="${h}" rx="${h / 2}" fill="${C.bg}" stroke="${C.acc}" stroke-width="5"/>
+    <circle cx="40" cy="${h / 2}" r="20" fill="${C.acc}"/>
+    <path d="M40 ${h / 2 - 10} v20 M30 ${h / 2} h20" stroke="${C.bg}" stroke-width="6" stroke-linecap="round"/>
+    <text x="74" y="${h / 2 + 13}" font-size="${size}" font-weight="700" fill="${C.fg}">${esc(testo)}</text>
+  </g>`;
+}
+
 const PALCO = { gancio: palcoGancio, punto: palcoPunto, fine: palcoFine };
 
 const DISEGNA = { gancio: scenaGancio, punto: scenaPunto, fine: scenaFine };
@@ -585,7 +598,7 @@ function contenuto(sc, n) {
   if (S.stile === "palco") {
     const zoom = 1;
     const scena = PALCO[sc.tipo](sc, k, t, b);
-    return palco(t) + `<g transform="translate(540 900) scale(${zoom}) translate(-540 -900)">${scena}</g>` + sottotitoli(sc, n) + pill;
+    return palco(t) + `<g transform="translate(540 900) scale(${zoom}) translate(-540 -900)">${scena}</g>` + sottotitoli(sc, n) + pill + (S.bollino && sc.tipo !== "fine" ? bollinoSegui(t) : "");
   }
   return DISEGNA[sc.tipo](sc, k, t, b) + pill;
 }

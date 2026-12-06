@@ -47,7 +47,7 @@
       "stop"
     ],
     "invio": "Ti è arrivata? *Scrivi 1* nei commenti",
-    "annuncio": "",
+    "annuncio": "Ogni sera alle 20 smaschero un messaggio truffa: segui per riconoscerlo prima che arrivi a te",
     "solo_reel": true,
     "reel_stile": "palco",
     "reel_segui": "E segui la pagina per non farti fregare!",
@@ -56,7 +56,8 @@
       "testo": "Hai una multa da 87 euro. Paga entro oggi e risparmi il 30%.",
       "link": "pagopa-multe.online",
       "voce": "Hai una multa da ottantasette euro. Paga entro oggi e risparmi il trenta per cento."
-    }
+    },
+    "reel_bollino": true
   },
   "data_prevista": "2026-12-06"
 }
