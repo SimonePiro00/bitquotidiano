@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #20: i finti punti TIM in scadenza",
@@ -60,5 +60,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-07"
+  "data_prevista": "2026-12-07",
+  "media_id": "18131454826914196",
+  "reel_id": "18131454826914196"
 }
