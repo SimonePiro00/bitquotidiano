@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #21: il finto buono spesa Esselunga di Natale",
@@ -61,5 +61,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-08"
+  "data_prevista": "2026-12-08",
+  "media_id": "18120455594601088",
+  "reel_id": "18120455594601088"
 }
