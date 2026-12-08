@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #19: la finta multa da pagare con pagoPA",
@@ -60,5 +60,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-06"
+  "data_prevista": "2026-12-06",
+  "media_id": "18100449248673900",
+  "reel_id": "18100449248673900"
 }
