@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #22: la finta tessera sanitaria scaduta",
@@ -61,5 +61,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-09"
+  "data_prevista": "2026-12-09",
+  "media_id": "18100539260657416",
+  "reel_id": "18100539260657416"
 }
