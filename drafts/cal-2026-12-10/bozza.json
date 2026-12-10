@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #23: il finto bollo auto non pagato",
@@ -61,5 +61,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-10"
+  "data_prevista": "2026-12-10",
+  "media_id": "18119384234015047",
+  "reel_id": "18119384234015047"
 }
