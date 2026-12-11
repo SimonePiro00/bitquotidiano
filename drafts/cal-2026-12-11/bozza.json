@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #24: il finto allarme Nexi sulla carta",
@@ -60,5 +60,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-11"
+  "data_prevista": "2026-12-11",
+  "media_id": "17961367212335812",
+  "reel_id": "17961367212335812"
 }
