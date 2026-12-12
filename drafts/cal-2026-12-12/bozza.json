@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #25: il finto avviso di Instagram sull'account",
@@ -61,5 +61,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-12"
+  "data_prevista": "2026-12-12",
+  "media_id": "17877487011601888",
+  "reel_id": "17877487011601888"
 }
