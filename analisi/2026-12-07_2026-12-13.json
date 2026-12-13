@@ -1,0 +1,135 @@
+{
+  "periodo": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "profilo": {
+    "id": "17841419448745802",
+    "followers_count": 3,
+    "media_count": 28,
+    "username": "bitquotidiano.it"
+  },
+  "account": {
+    "reach": {
+      "value": 371
+    },
+    "follows_and_unfollows": null,
+    "profile_views": {
+      "value": 0
+    }
+  },
+  "post": [
+    {
+      "id": "18131454826914196",
+      "data": "2026-12-07T19:38:00+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DgqMmlZhTPf/",
+      "titolo": "i finti punti TIM in scadenza",
+      "reach": 98,
+      "views": 105,
+      "saved": 0,
+      "shares": 1,
+      "likes": 2,
+      "comments": 1,
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 3047,
+      "ig_reels_video_view_total_time": 320036
+    },
+    {
+      "id": "18100449248673900",
+      "data": "2026-12-08T12:18:49+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/Dgr_I2Lh7HX/",
+      "titolo": "la finta multa da pagare con pagoPA",
+      "reach": 11,
+      "views": 16,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 2964,
+      "ig_reels_video_view_total_time": 50391
+    },
+    {
+      "id": "18120455594601088",
+      "data": "2026-12-08T19:02:25+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DgstVC9hbed/",
+      "titolo": "il finto buono spesa Esselunga di Natale",
+      "reach": 40,
+      "views": 51,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3641,
+      "ig_reels_video_view_total_time": 174791
+    },
+    {
+      "id": "18100539260657416",
+      "data": "2026-12-09T19:01:46+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DgvSDDlhSqo/",
+      "titolo": "la finta tessera sanitaria scaduta",
+      "reach": 19,
+      "views": 19,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 2388,
+      "ig_reels_video_view_total_time": 50154
+    },
+    {
+      "id": "18119384234015047",
+      "data": "2026-12-10T19:01:59+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/Dgx23t2i0YS/",
+      "titolo": "il finto bollo auto non pagato",
+      "reach": 103,
+      "views": 110,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 4190,
+      "ig_reels_video_view_total_time": 440020
+    },
+    {
+      "id": "17961367212335812",
+      "data": "2026-12-11T19:01:48+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/Dg0bo48TNtK/",
+      "titolo": "il finto allarme Nexi sulla carta",
+      "reach": 46,
+      "views": 52,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3455,
+      "ig_reels_video_view_total_time": 162392
+    },
+    {
+      "id": "17877487011601888",
+      "data": "2026-12-12T19:01:45+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/Dg3AbgqBWCN/",
+      "titolo": "il finto avviso di Instagram sull'account",
+      "reach": 102,
+      "views": 108,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 2897,
+      "ig_reels_video_view_total_time": 292650
+    }
+  ]
+}
