@@ -47,7 +47,7 @@
       "soldi",
       "telefono"
     ],
-    "invio": "Scrivi V se è vero, F se è falso",
+    "invio": "*Mandalo* a chi si spaventa facilmente",
     "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
@@ -63,6 +63,7 @@
       "ora": "20:00",
       "data": "giovedì 17 dicembre"
     },
-    "prima_riga": "Truffa SMS Polizia di Stato: la finta convocazione per reato"
+    "prima_riga": "Truffa SMS Polizia di Stato: la finta convocazione per reato",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
   }
 }

@@ -47,7 +47,7 @@
       "telefono",
       "carta"
     ],
-    "invio": "Scrivi V se è vero, F se è falso",
+    "invio": "*Mandalo* a chi ha un conto in banca",
     "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
@@ -61,6 +61,7 @@
       "ora": "20:00",
       "data": "martedì 15 dicembre"
     },
-    "prima_riga": "Truffa SMS UniCredit: il finto bonifico in uscita"
+    "prima_riga": "Truffa SMS UniCredit: il finto bonifico in uscita",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
   }
 }

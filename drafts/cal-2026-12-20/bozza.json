@@ -47,7 +47,7 @@
       "carta",
       "telefono"
     ],
-    "invio": "Scrivi V se è vero, F se è falso",
+    "invio": "*Mandalo* a chi ascolta musica tutto il giorno",
     "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
@@ -61,6 +61,7 @@
       "ora": "20:00",
       "data": "domenica 20 dicembre"
     },
-    "prima_riga": "Truffa SMS Spotify: abbonamento Premium sospeso"
+    "prima_riga": "Truffa SMS Spotify: abbonamento Premium sospeso",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
   }
 }

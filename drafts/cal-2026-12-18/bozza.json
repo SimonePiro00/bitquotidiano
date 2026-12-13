@@ -47,7 +47,7 @@
       "telefono",
       "carta"
     ],
-    "invio": "Scrivi V se è vero, F se è falso",
+    "invio": "*Mandalo* a chi usa l'app IO",
     "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
@@ -63,6 +63,7 @@
       "ora": "20:00",
       "data": "venerdì 18 dicembre"
     },
-    "prima_riga": "Truffa SMS app IO: il finto rimborso da ricevere"
+    "prima_riga": "Truffa SMS app IO: il finto rimborso da ricevere",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
   }
 }

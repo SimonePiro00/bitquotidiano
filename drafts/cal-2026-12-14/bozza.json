@@ -47,7 +47,7 @@
       "link",
       "telefono"
     ],
-    "invio": "Scrivi V se è vero, F se è falso",
+    "invio": "*Mandalo* a chi ha l'iPhone pieno di foto",
     "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
@@ -62,6 +62,7 @@
       "ora": "20:00",
       "data": "lunedì 14 dicembre"
     },
-    "prima_riga": "Truffa SMS iCloud: spazio pieno e foto cancellate"
+    "prima_riga": "Truffa SMS iCloud: spazio pieno e foto cancellate",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
   }
 }

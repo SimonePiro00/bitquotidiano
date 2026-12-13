@@ -251,7 +251,7 @@ function aereo(x, y, sc, rot) {
 
 /** Pillola in alto "Mandalo a ...": visibile dal primo fotogramma, ogni tanto saltella. */
 function pillola(t, alfa = 1) {
-  const testo = pulito(S.invio);
+  const testo = pulito(S.pillola || S.invio);   // "reel_pillola": testo solo scritto in alto, diverso dall'invito finale detto a voce
   const size = 46, spazio = 8, tw = larghezza(testo, size) + spazio * (testo.split(" ").length - 1), w = tw + 130, x = 60, y = 150;
   const ciclo = t % 2.5, salto = ciclo < 0.5 ? Math.sin(ciclo / 0.5 * Math.PI) : 0;
   return `<g opacity="${alfa}" transform="translate(${x} ${y - 14 * salto}) rotate(${-2 * salto} 0 45)">

@@ -47,7 +47,7 @@
       "carta",
       "stop"
     ],
-    "invio": "Scrivi V se è vero, F se è falso",
+    "invio": "*Mandalo* a chi compra il biglietto ogni anno",
     "annuncio": "",
     "solo_reel": true,
     "reel_stile": "palco",
@@ -63,6 +63,7 @@
       "ora": "20:00",
       "data": "sabato 19 dicembre"
     },
-    "prima_riga": "Truffa SMS Lotteria Italia: la finta vincita da ritirare"
+    "prima_riga": "Truffa SMS Lotteria Italia: la finta vincita da ritirare",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
   }
 }
