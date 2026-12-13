@@ -8,7 +8,8 @@ Uso:
   python run.py leggi "LINK1 LINK2" --account NOME  # scarica testo e immagini di post indicati
   python run.py analisi --dal AAAA-MM-GG --al AAAA-MM-GG  # risultati dei post pubblicati nel periodo
   python run.py giornaliero           # follower di oggi + visualizzazioni e tempo medio dei Reel (analisi/*.csv)
-  python run.py reel ID [ID...]      # crea reel.mp4 (cartoon con Bit; muto senza --voce); --stile infografica|bit
+  python run.py publish ID --conferma --prova  # pubblica reel_breve.mp4 come trial reel (solo a chi non segue)
+  python run.py reel ID [ID...]      # crea reel.mp4 (--breve: reel_breve.mp4 da 7-10 s) (cartoon con Bit; muto senza --voce); --stile infografica|bit
   python run.py demo FILE.json        # disegna le slide da una bozza di esempio, senza API
 """
 import argparse
@@ -117,6 +118,8 @@ def cmd_publish(args):
         sys.exit("Aggiungi --conferma per pubblicare davvero.")
     folder = DRAFTS_DIR / args.id
     record = json.loads((folder / "bozza.json").read_text())
+    if args.prova:
+        return _publish_prova(args.id, folder, record)
     story, reel = folder / "story.jpg", folder / "reel.mp4"
     # Dal 14/11/2026 Simone pubblica SOLO Reel: niente carosello, il Reel prende il posto del post (e la storia lo segue).
     # Il carosello esce solo se la bozza dice esplicitamente "solo_reel": false.
@@ -136,10 +139,10 @@ def cmd_publish(args):
     b = record["bozza"]
     hashtag = " ".join(f"#{h}" for h in b["hashtag"])
     salva = lambda: (folder / "bozza.json").write_text(json.dumps(record, ensure_ascii=False, indent=2))
-    # La didascalia del Reel parte dal titolo, così non si confonde con quella del carosello.
-    didascalia_reel = f"{b['slides'][0]['titolo']}\n\n{b['didascalia']}\n\n{hashtag}"
+    didascalia_reel = _didascalia_reel(b)
     if fai_post and solo_reel:
-        record["media_id"] = record["reel_id"] = publish_reel(f"{base}/{args.id}/reel.mp4", didascalia_reel, in_griglia=True)
+        record["media_id"] = record["reel_id"] = publish_reel(f"{base}/{args.id}/reel.mp4", didascalia_reel, in_griglia=True,
+                                                            collaboratori=b.get("collaboratori"))
         record["stato"] = "pubblicata"
         salva()
         fai_reel = False
@@ -173,6 +176,39 @@ def cmd_publish(args):
         print(f"Reel pubblicato: {record['reel_id']}")
 
 
+def _prima_riga(b: dict) -> str:
+    """Prima riga della didascalia: le parole che la gente cerca su Instagram (la ricerca legge le didascalie).
+    Si può scrivere a mano nel campo "prima_riga"; altrimenti "Truffa SMS <mittente>: <titolo>"."""
+    if b.get("prima_riga"):
+        return b["prima_riga"]
+    titolo, sms = b["slides"][0]["titolo"], b.get("reel_sms") or {}
+    if sms.get("mittente") and sms["mittente"].lower() not in titolo.lower():
+        return f"Truffa SMS {sms['mittente']}: {titolo}"
+    return f"Truffa SMS: {titolo}" if sms else titolo
+
+
+def _didascalia_reel(b: dict) -> str:
+    hashtag = " ".join(f"#{h}" for h in b["hashtag"])
+    return f"{_prima_riga(b)}\n\n{b['didascalia']}\n\n{hashtag}"
+
+
+def _publish_prova(id_: str, folder: Path, record: dict):
+    """Test A/B (dal 13/12/2026): pubblica reel_breve.mp4 come trial reel, mostrato solo a chi non segue
+    la pagina e non visibile sul profilo. Se va bene Instagram lo "promuove" da solo (SS_PERFORMANCE)."""
+    from pipeline.publish import publish_reel
+
+    breve = folder / "reel_breve.mp4"
+    if not breve.exists():
+        sys.exit("Manca reel_breve.mp4: crealo prima con 'Crea Reel con voce' e la casella 'breve'.")
+    if record.get("reel_prova_id"):
+        sys.exit(f"Trial reel già pubblicato ({record['reel_prova_id']}).")
+    base = env("PUBLIC_IMAGE_BASE_URL", required=True).rstrip("/")
+    _attendi_pages([breve], [f"{base}/{id_}/{breve.name}"])
+    record["reel_prova_id"] = publish_reel(f"{base}/{id_}/{breve.name}", _didascalia_reel(record["bozza"]), prova=True)
+    (folder / "bozza.json").write_text(json.dumps(record, ensure_ascii=False, indent=2))
+    print(f"Trial reel pubblicato: {record['reel_prova_id']}")
+
+
 def cmd_reel(args):
     # Voce scelta da Simone il 14/11/2026: Puck (Chirp 3 HD, gratuita) a 1.12.
     os.environ.setdefault("BIT_VOCE", "google:it-IT-Chirp3-HD-Puck")
@@ -188,7 +224,10 @@ def cmd_reel(args):
         if b.get("reel_punti") and args.stile == "cartoon":
             from pipeline.reel_cartoon import make_reel_cartoon
             b.setdefault("reel_stile", "palco")
-            print(make_reel_cartoon(folder, b, "reel.mp4", seme=id_))
+            if args.breve:   # versione da 7-10 s per il test A/B con i trial reel
+                print(make_reel_cartoon(folder, dict(b, _breve=True), "reel_breve.mp4", seme=id_))
+            else:
+                print(make_reel_cartoon(folder, b, "reel.mp4", seme=id_))
         elif b.get("reel_punti"):
             from pipeline.reel_lampo import make_reel_lampo
             print(make_reel_lampo(folder, b.get("gancio") or b["slides"][0]["titolo"], b.get("reel_titolo") or "",
@@ -237,11 +276,11 @@ def main():
     c = sub.add_parser("check"); c.add_argument("--backfill", type=int, default=0); c.add_argument("--rigenera", default=""); c.set_defaults(fn=cmd_check)
     pn = sub.add_parser("piano"); pn.add_argument("--giorni", type=int, default=1); pn.add_argument("--data", default=""); pn.add_argument("--rigenera", action="store_true"); pn.set_defaults(fn=cmd_piano)
     sub.add_parser("list").set_defaults(fn=cmd_list)
-    pb = sub.add_parser("publish"); pb.add_argument("id"); pb.add_argument("--conferma", action="store_true"); pb.add_argument("--senza-storia", action="store_true"); pb.add_argument("--senza-reel", action="store_true"); pb.set_defaults(fn=cmd_publish)
+    pb = sub.add_parser("publish"); pb.add_argument("id"); pb.add_argument("--conferma", action="store_true"); pb.add_argument("--senza-storia", action="store_true"); pb.add_argument("--senza-reel", action="store_true"); pb.add_argument("--prova", action="store_true", help="pubblica reel_breve.mp4 come trial reel"); pb.set_defaults(fn=cmd_publish)
     lg = sub.add_parser("leggi"); lg.add_argument("link"); lg.add_argument("--account", default="technologybrief"); lg.set_defaults(fn=cmd_leggi)
     gi = sub.add_parser("giornaliero"); gi.set_defaults(fn=cmd_giornaliero)
     an = sub.add_parser("analisi"); an.add_argument("--dal", required=True); an.add_argument("--al", required=True); an.set_defaults(fn=cmd_analisi)
-    rl = sub.add_parser("reel"); rl.add_argument("id", nargs="+"); rl.add_argument("--stile", choices=["cartoon", "bit", "infografica"], default="cartoon"); rl.add_argument("--voce", action="store_true"); rl.set_defaults(fn=cmd_reel)
+    rl = sub.add_parser("reel"); rl.add_argument("id", nargs="+"); rl.add_argument("--stile", choices=["cartoon", "bit", "infografica"], default="cartoon"); rl.add_argument("--voce", action="store_true"); rl.add_argument("--breve", action="store_true", help="crea reel_breve.mp4 (7-10 s)"); rl.set_defaults(fn=cmd_reel)
     d = sub.add_parser("demo"); d.add_argument("file"); d.add_argument("--out", default="esempi"); d.set_defaults(fn=cmd_demo)
     args = p.parse_args()
     args.fn(args)

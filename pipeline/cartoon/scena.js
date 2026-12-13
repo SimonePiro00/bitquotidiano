@@ -569,7 +569,7 @@ function palcoFine(sc, k, t, b) {
     coriandoli += `<rect x="${(j * 151) % W}" y="${300 + f * 1000}" width="18" height="10" rx="3" fill="${j % 3 ? C.acc : C.fg}" opacity="${0.8 * (1 - f)}" transform="rotate(${t * 300 + j * 40} ${(j * 151) % W} ${300 + f * 1000})"/>`;
   }
   return `${coriandoli}
-    ${testo(S.invio, 60, 370, Math.min(70, 70 * 960 / larghezza(pulito(S.invio), 70)), 960, k, C.fg, 0.05).svg}
+    ${S.invio ? testo(S.invio, 60, 370, Math.min(70, 70 * 960 / larghezza(pulito(S.invio), 70)), 960, k, C.fg, 0.05).svg : ""}
     ${card}${mano}
     ${bit({ x: 330, y: 1260 - 60 * salto, s: 0.6, t, bocca: b, umore: "felice", bs: 165 + 18 * Math.sin(t * 12), bd: 150, tilt: -6, guarda: [1, -1],
            squash: salto < 0.15 ? 0.07 : -0.03, piedi: salto })}`;
@@ -594,7 +594,7 @@ const DISEGNA = { gancio: scenaGancio, punto: scenaPunto, fine: scenaFine };
 function contenuto(sc, n) {
   const k = (n - sc.da) / S.fps, t = n / S.fps;
   const b = S.bocca[n] || 0;
-  const pill = sc.tipo === "fine" ? "" : pillola(t);
+  const pill = sc.tipo === "fine" || !S.invio ? "" : pillola(t);   // il Reel breve non ha la pillola
   if (S.stile === "palco") {
     const zoom = 1;
     const scena = PALCO[sc.tipo](sc, k, t, b);
