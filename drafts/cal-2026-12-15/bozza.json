@@ -1,0 +1,66 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #28: il finto bonifico UniCredit da bloccare",
+    "slides": [
+      {
+        "titolo": "il finto bonifico UniCredit da bloccare",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Quel bonifico non esiste. Poi un finto operatore ti ruba i soldi. Chiama il numero sul retro della carta.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha il conto in banca (cioè a tutti)",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Bonifico di 1.250 € in uscita, se non sei stato tu chiama subito\" 🏦 Sembra UniCredit. È una truffa.\n\nIl numero da chiamare è dei truffatori: un finto operatore ti dice che il conto è in pericolo e ti convince a spostare i soldi su un \"conto sicuro\", che è il loro.\n\nCome difendersi: non chiamare mai numeri scritti in un SMS. Apri l'app della banca o chiama il numero sul retro della carta. La banca non ti chiede mai di spostare soldi.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi ha il conto in banca (cioè a tutti).\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "unicredit",
+      "banca",
+      "bonifico",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Avvisi UniCredit sullo smishing"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #28 · il finto bonifico UniCredit",
+    "reel_punti": [
+      "Falso! Quel bonifico non esiste",
+      "Poi un finto operatore ti ruba i soldi",
+      "Chiama il numero sul retro della carta"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "telefono",
+      "carta"
+    ],
+    "invio": "Scrivi V se è vero, F se è falso",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "UniCredit",
+      "testo": "Bonifico di 1.250 € in uscita. Se non sei stato tu, chiama subito il numero dell'assistenza qui sotto.",
+      "voce": "Bonifico di milleduecentocinquanta euro in uscita. Se non sei stato tu, chiama subito il numero dell'assistenza qui sotto."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "martedì 15 dicembre"
+    },
+    "prima_riga": "Truffa SMS UniCredit: il finto bonifico in uscita"
+  }
+}

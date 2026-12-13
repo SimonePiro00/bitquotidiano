@@ -489,7 +489,7 @@ function pannello(rivelati, attivo, k, t, x0, y0, w, sblocco = 1) {
 
 /** Notifica SMS finta ma realistica: il messaggio truffa che chi guarda potrebbe aver ricevuto davvero. */
 function notificaSms(k, t) {
-  const m = S.sms, size = 44, x = 60, y = 300, w = 960;
+  const m = S.sms, size = 44, x = 60, y = S.blocco ? NOTIFICA_Y_BLOCCO : 300, w = 960;
   const { parole, righe } = impagina(m.testo, size, w - 80, 500);
   const h = 130 + (righe + (m.link ? 1 : 0)) * size * 1.2;
   const e = easeBack(clamp(k / 0.35));
@@ -504,11 +504,26 @@ function notificaSms(k, t) {
     ${corpo}${m.link ? `<text x="40" y="${120 + righe * size * 1.2}" font-size="${size}" font-weight="700" fill="#1A5FD0" text-decoration="underline">${esc(m.link)}</text>` : ""}</g>` };
 }
 
+/** Schermata di blocco del telefono (approvata il 6/12/2026): data e ora grandi con la notifica sotto.
+ * Sta sotto la pillola "Scrivi V o F", che resta visibile dal primo fotogramma (la domanda arriva prima della risposta). */
+const BLOCCO_Y = 270, NOTIFICA_Y_BLOCCO = 470;
+function schermataBlocco(hNotifica, t) {
+  const B = S.blocco, fondo = NOTIFICA_Y_BLOCCO + hNotifica + 30;
+  return `<g>
+    <rect x="30" y="${BLOCCO_Y}" width="1020" height="${fondo - BLOCCO_Y}" rx="56" fill="${C.medio}" opacity="0.6" stroke="${C.muted}" stroke-width="4"/>
+    <g transform="translate(540 ${BLOCCO_Y + 46})">
+      <rect x="-13" y="-4" width="26" height="22" rx="5" fill="${C.fg}"/>
+      <path d="M-8 -4 V-10 Q-8 -20 0 -20 Q8 -20 8 -10 V-4" fill="none" stroke="${C.fg}" stroke-width="5"/></g>
+    <text x="540" y="${BLOCCO_Y + 104}" font-size="34" font-weight="500" fill="${C.fg}" text-anchor="middle">${esc(B.data || "")}</text>
+    <text x="540" y="${BLOCCO_Y + 186}" font-size="88" font-weight="700" fill="${C.fg}" text-anchor="middle">${esc(B.ora || "20:00")}</text></g>`;
+}
+
 function palcoGancio(sc, k, t, b) {
   if (S.sms) {
     const n = notificaSms(k, t);
-    const tx = testo(S.gancio, 60, 300 + n.h + 130, 96, 960, -1);
-    return `${n.svg}${tx.svg}
+    const base = S.blocco ? NOTIFICA_Y_BLOCCO : 300;
+    const tx = testo(S.gancio, 60, base + n.h + (S.blocco ? 120 : 130), S.blocco ? 84 : 96, 960, -1);
+    return `${S.blocco ? schermataBlocco(n.h, t) : ""}${n.svg}${tx.svg}
     ${bit({ x: 290, y: 1250, s: 0.72, t, bocca: b, umore: "preoccupato", bs: 150 + 12 * Math.sin(t * 6), bd: 70, tilt: 6 * Math.sin(t * 1.7), guarda: [1, -0.6], squash: 0.02 * Math.sin(t * 6) })}
     <g transform="translate(730 ${1000 + 10 * Math.sin(t * 3)}) rotate(${-6 + 4 * Math.sin(t * 2.5)}) scale(0.62)">${icona(S.icona_gancio, t)}</g>`;
   }

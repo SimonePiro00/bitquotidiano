@@ -1,0 +1,67 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #29: il finto pacco DHL fermo in dogana",
+    "slides": [
+      {
+        "titolo": "il finto pacco DHL fermo in dogana",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Arriva anche se non aspetti pacchi. E con pochi euro ti rubano la carta. Controlla il pacco nell'app del corriere.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi sta aspettando i regali di Natale",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo pacco è fermo in dogana, paga 2,99 € di dazi\" 📦 Sembra DHL. È una truffa.\n\nSotto Natale tutti aspettano un pacco, e la cifra è così piccola che si paga senza pensarci. Ma il sito è falso e i dati della carta finiscono ai truffatori.\n\nCome difendersi: controlla le spedizioni solo dall'app o dal sito ufficiale del corriere, inserendo tu il numero di tracciamento. Non pagare mai dazi da un link in un SMS.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi sta aspettando i regali di Natale.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "dhl",
+      "pacco",
+      "dogana",
+      "natale",
+      "sms",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "DHL Italia: avvisi su messaggi fraudolenti"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #29 · il finto pacco DHL in dogana",
+    "reel_punti": [
+      "Falso! Arriva anche se non aspetti pacchi",
+      "E con pochi euro ti rubano la carta",
+      "Controlla il pacco nell'app del corriere"
+    ],
+    "reel_icone": [
+      "pacco",
+      "pacco",
+      "carta",
+      "telefono"
+    ],
+    "invio": "Scrivi V se è vero, F se è falso",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "DHL",
+      "testo": "Il tuo pacco è fermo in dogana. Paga 2,99 € di dazi per riceverlo.",
+      "link": "dhl-dogana-pagamento.com",
+      "voce": "Il tuo pacco è fermo in dogana. Paga due euro e novantanove di dazi per riceverlo."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "mercoledì 16 dicembre"
+    },
+    "prima_riga": "Truffa SMS DHL: pacco fermo in dogana e dazi da pagare"
+  }
+}

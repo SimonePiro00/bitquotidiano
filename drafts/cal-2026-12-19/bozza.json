@@ -1,0 +1,68 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #32: la finta vincita della Lotteria Italia",
+    "slides": [
+      {
+        "titolo": "la finta vincita della Lotteria Italia",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! L'estrazione è il 6 gennaio. E per un premio vero non paghi spese. I vincitori si controllano sul sito ADM.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi compra il biglietto ogni anno",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo biglietto è vincente, paga 4,90 € per ritirare il premio\" 🎟️ Sembra la Lotteria Italia. È una truffa.\n\nL'estrazione della Lotteria Italia è il 6 gennaio: a dicembre nessun biglietto può essere già vincente. Le \"spese\" servono solo a prenderti i dati della carta.\n\nCome difendersi: i biglietti vincenti si controllano sul sito ufficiale di ADM (Agenzia delle Dogane e dei Monopoli). Per ritirare un premio vero non si paga nulla.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi compra il biglietto ogni anno.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "lotteriaitalia",
+      "lotteria",
+      "natale",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "ADM: data estrazione Lotteria Italia 2026/27 (6 gennaio) e avvisi truffe"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #32 · la finta vincita della Lotteria",
+    "reel_punti": [
+      "Falso! L'estrazione è il 6 gennaio",
+      "E per un premio vero non paghi spese",
+      "I vincitori si controllano sul sito ADM"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "carta",
+      "stop"
+    ],
+    "invio": "Scrivi V se è vero, F se è falso",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Lotteria Italia",
+      "apertura": "Nuovo messaggio dalla Lotteria Italia.",
+      "testo": "Il tuo biglietto è vincente! Paga 4,90 € di spese per ritirare il premio.",
+      "link": "lotteria-italia-premi.com",
+      "voce": "Il tuo biglietto è vincente! Paga quattro euro e novanta di spese per ritirare il premio."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "sabato 19 dicembre"
+    },
+    "prima_riga": "Truffa SMS Lotteria Italia: la finta vincita da ritirare"
+  }
+}
