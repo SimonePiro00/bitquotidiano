@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #26: il finto rimborso di Trenitalia",
@@ -61,5 +61,7 @@
     },
     "reel_bollino": true
   },
-  "data_prevista": "2026-12-13"
+  "data_prevista": "2026-12-13",
+  "media_id": "18081954155450977",
+  "reel_id": "18081954155450977"
 }
