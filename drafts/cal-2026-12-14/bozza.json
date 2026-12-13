@@ -1,0 +1,68 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #27: il finto avviso di iCloud pieno",
+    "slides": [
+      {
+        "titolo": "il finto avviso di iCloud pieno",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Le foto non vengono cancellate. E il link porta a un sito copiato. Controlla lo spazio nelle Impostazioni.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha l'iPhone pieno di foto",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo spazio iCloud è pieno, le foto verranno eliminate\" 📸 Sembra Apple. È una truffa.\n\nTi spaventa con le foto per farti cliccare: il link porta a un sito copiato che ti chiede i dati della carta per \"più spazio\".\n\nCome difendersi: se iCloud è pieno smette solo di fare il backup, le foto restano sul telefono. Lo spazio lo controlli in Impostazioni > il tuo nome > iCloud.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi ha l'iPhone pieno di foto.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "icloud",
+      "iphone",
+      "apple",
+      "foto",
+      "sms",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Supporto Apple: messaggi di phishing e iCloud pieno"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #27 · il finto iCloud pieno",
+    "reel_punti": [
+      "Falso! Le foto non vengono cancellate",
+      "E il link porta a un sito copiato",
+      "Controlla lo spazio nelle Impostazioni"
+    ],
+    "reel_icone": [
+      "avviso",
+      "avviso",
+      "link",
+      "telefono"
+    ],
+    "invio": "*Mandalo* a chi ha l'iPhone pieno di foto",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "iCloud",
+      "testo": "Il tuo spazio iCloud è pieno. Le tue foto verranno eliminate entro 24 ore.",
+      "link": "icloud-spazio-foto.com",
+      "voce": "Il tuo spazio iCloud è pieno. Le tue foto verranno eliminate entro ventiquattro ore."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "lunedì 14 dicembre"
+    },
+    "prima_riga": "Truffa SMS iCloud: spazio pieno e foto cancellate",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #31: il finto rimborso dell'app IO",
+    "slides": [
+      {
+        "titolo": "il finto rimborso dell'app IO",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! L'app IO non scrive per SMS. I messaggi veri sono solo nell'app. E un rimborso non chiede la carta.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi usa l'app IO",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Hai un rimborso di 87,50 € da ricevere\" 💶 Sembra l'app IO. È una truffa.\n\nUsa il nome dell'app dei servizi pubblici per sembrare ufficiale, ma il link porta a un sito copiato che vuole i dati della tua carta.\n\nCome difendersi: i messaggi veri dell'app IO li trovi solo aprendo l'app. Per ricevere un rimborso non devi mai inserire i dati della carta.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi usa l'app IO.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "appio",
+      "rimborso",
+      "pagopa",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "PagoPA / io.italia.it: avvisi su messaggi falsi"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #31 · il finto rimborso app IO",
+    "reel_punti": [
+      "Falso! L'app IO non scrive per SMS",
+      "I messaggi veri sono solo nell'app",
+      "E un rimborso non chiede la carta"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "telefono",
+      "carta"
+    ],
+    "invio": "*Mandalo* a chi usa l'app IO",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "App IO",
+      "apertura": "Nuovo messaggio dall'app IO.",
+      "testo": "Hai un rimborso di 87,50 € da ricevere. Inserisci la tua carta per l'accredito.",
+      "link": "app-io-rimborsi.it",
+      "voce": "Hai un rimborso di ottantasette euro e cinquanta da ricevere. Inserisci la tua carta per l'accredito."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "venerdì 18 dicembre"
+    },
+    "prima_riga": "Truffa SMS app IO: il finto rimborso da ricevere",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
+  }
+}

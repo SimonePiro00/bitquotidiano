@@ -1,0 +1,67 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #33: il finto Spotify Premium sospeso",
+    "slides": [
+      {
+        "titolo": "il finto Spotify Premium sospeso",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Guarda il link: non è di Spotify. Poi ti chiede i dati della carta. L'abbonamento lo controlli nell'app.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ascolta musica tutto il giorno",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo abbonamento Premium è sospeso, aggiorna il pagamento\" 🎧 Sembra Spotify. È una truffa.\n\nIl link porta a una pagina identica a quella di Spotify, ma i dati della carta che inserisci vanno ai truffatori.\n\nCome difendersi: lo stato dell'abbonamento lo vedi solo nell'app o su spotify.com, entrando tu. Non aggiornare mai il pagamento da un link in un SMS.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi ascolta musica tutto il giorno.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "spotify",
+      "abbonamento",
+      "musica",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Supporto Spotify: email e messaggi di phishing"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #33 · il finto Spotify sospeso",
+    "reel_punti": [
+      "Falso! Guarda il link: non è di Spotify",
+      "Poi ti chiede i dati della carta",
+      "L'abbonamento lo controlli nell'app"
+    ],
+    "reel_icone": [
+      "avviso",
+      "link",
+      "carta",
+      "telefono"
+    ],
+    "invio": "*Mandalo* a chi ascolta musica tutto il giorno",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Spotify",
+      "testo": "Il tuo abbonamento Premium è sospeso. Aggiorna il pagamento per non perdere la tua musica.",
+      "link": "spotify-premium-account.com"
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "domenica 20 dicembre"
+    },
+    "prima_riga": "Truffa SMS Spotify: abbonamento Premium sospeso",
+    "reel_pillola": "Scrivi V se è vero, F se è falso"
+  }
+}
