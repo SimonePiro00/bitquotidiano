@@ -97,15 +97,22 @@ def copione_e_audio(b: dict, seme: str):
     gancio, annuncio = b.get("gancio") or b["slides"][0]["titolo"], b.get("annuncio") or "Il terzo è quello che frega tutti"
     invio = b.get("invio") or "*Mandalo* a chi ne ha bisogno"
     punti = b["reel_punti"][:3]
+    breve = bool(b.get("_breve"))
+    if breve:
+        # Versione breve (test A/B dal 13/12/2026, 7-10 s): SMS + "Vero o falso?" + frase chiave,
+        # un solo punto (la risposta) e un invito a seguire cortissimo. Niente annuncio né invito ai commenti.
+        punti = (b.get("reel_punti_brevi") or punti)[:1]
     icone = [i if i in ICONE else "avviso" for i in (b.get("reel_icone") or icone_auto(b))] + ["avviso"] * 4
     serie, _, titolo = (b.get("reel_titolo") or "").partition(" · ")
     pulito = lambda x: x.replace("*", "")
     # Invito a seguire (scelto da Simone): segui la pagina per non farti fregare.
     segui = b.get("reel_segui") or "Segui la pagina per non farti fregare!"
+    if breve:
+        invio, segui = "", b.get("reel_segui_breve") or "Segui per non cascarci!"
     prossima = ""
     sms = b.get("reel_sms")   # {"mittente", "testo"}: il messaggio truffa mostrato e letto nel primo secondo
     if sms:
-        annuncio = b.get("annuncio") or ""
+        annuncio = "" if breve else (b.get("annuncio") or "")
         # Detto a voce: "Nuovo messaggio da <marchio>." + il testo (campo "voce" per leggere bene cifre e nomi).
         da = sms.get("apertura") or f"Nuovo messaggio da {sms.get('mittente_voce') or sms['mittente']}."   # "apertura" per i nomi con l'articolo ("dal Ministero")
         if sms.get("chiave"):   # gancio veloce: subito la domanda, poi solo la frase chiave del messaggio
@@ -113,7 +120,7 @@ def copione_e_audio(b: dict, seme: str):
         else:
             sms = dict(sms, detto=f"{da} {sms.get('voce') or sms['testo']}", dopo="")
     apertura = (sms["detto"].rstrip(".") + ". " if sms else "") + pulito(gancio) + (" " + sms["dopo"] if sms and sms["dopo"] else "") + (f" {annuncio}." if annuncio else "")
-    frasi = [apertura] + [p.rstrip(".") + "." for p in punti] + [f"{pulito(invio)}. {segui}"]
+    frasi = [apertura] + [p.rstrip(".") + "." for p in punti] + [f"{pulito(invio)}. {segui}" if invio else segui]
     parole_scena = [(_parole(sms["detto"]) if sms else []) + _parole(gancio) + (_parole(sms["dopo"]) if sms else []) + _parole(annuncio)] + [_parole(p) for p in punti] + [_parole(invio) + _parole(segui)]
 
     con_voce = voce.disponibile()
@@ -122,6 +129,8 @@ def copione_e_audio(b: dict, seme: str):
     else:   # senza voce: ritmo di lettura, circa 14 caratteri al secondo
         parlato = [np.zeros(int(len(f) / 14 * voce.RATE), dtype=np.float32) for f in frasi]
     pausa = [0.15, 0.1, 0.1, 0.15, 0.6]   # respiro dopo ogni frase (l'ultima lascia tempo per il loop)
+    if breve:   # niente pausa lunga in fondo: il Reel deve ripartire subito (loop)
+        pausa = [0.1, 0.1, 0.25]
     SOSPENSE = float(b.get("reel_suspense", 0))   # >0: pausa con rullo prima del terzo punto: rullo di tamburi e lucchetto che trema
     scene, inizio = [], 0
     tipi = ["gancio"] + ["punto"] * len(punti) + ["fine"]
@@ -130,7 +139,7 @@ def copione_e_audio(b: dict, seme: str):
         sospensione = int(SOSPENSE * FPS) if tipo == "punto" and i == len(punti) else 0
         attacco += sospensione
         dur_voce = int(np.ceil(a.size / voce.RATE * FPS))
-        dur = attacco + dur_voce + int(pausa[min(i, 4)] * FPS)
+        dur = attacco + dur_voce + int(pausa[min(i, len(pausa) - 1)] * FPS)
         sc = {"tipo": tipo, "da": inizio, "a": inizio + dur, "voce_da": inizio + attacco,
               "parole": _tempi_parole(parole_scena[i], inizio + attacco, dur_voce)}
         if tipo == "punto":

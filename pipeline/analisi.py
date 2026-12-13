@@ -4,6 +4,7 @@ Serve il permesso instagram_manage_insights. Ogni metrica che l'API rifiuta vien
 così un cambio di versione dell'API non blocca tutto il resto.
 """
 import csv
+import json
 import time
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
@@ -73,6 +74,18 @@ def registro_giornaliero(cartella: Path = Path("analisi")) -> str:
             [[oggi, profilo.get("followers_count"), profilo.get("media_count")]])
     limite = datetime.now(timezone.utc) - timedelta(days=30)
     media = call("GET", f"{ig}/media", fields="id,caption,timestamp,media_type,permalink", limit=50)["data"]
+    # I trial reel (test A/B) potrebbero non comparire nell'elenco dei media: si aggiungono dalle bozze.
+    visti = {m["id"] for m in media}
+    for f in sorted(Path("drafts").glob("*/bozza.json")):
+        r = json.loads(f.read_text())
+        if r.get("reel_prova_id") and r["reel_prova_id"] not in visti:
+            try:
+                m = call("GET", r["reel_prova_id"], fields="id,caption,timestamp,media_type,permalink")
+            except GraphError as e:
+                print(f"Trial reel {r['reel_prova_id']} non leggibile: {e}")
+                continue
+            media.append(m)
+    prove = {json.loads(f.read_text()).get("reel_prova_id") for f in Path("drafts").glob("*/bozza.json")} - {None}
     righe = []
     for m in media:
         quando = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
@@ -80,7 +93,7 @@ def registro_giornaliero(cartella: Path = Path("analisi")) -> str:
             continue
         ins = _insights(m["id"], reel=True)
         media_ms = ins.get("ig_reels_avg_watch_time")
-        righe.append([oggi, m["id"], m["timestamp"][:10], (m.get("caption") or "").split("\n")[0][:60],
+        righe.append([oggi, m["id"], m["timestamp"][:10], ("[PROVA BREVE] " if m["id"] in prove else "") + (m.get("caption") or "").split("\n")[0][:60],
                       ins.get("views"), ins.get("reach"), round(media_ms / 1000, 1) if media_ms else "",
                       ins.get("shares"), ins.get("likes"), ins.get("comments"), ins.get("saved"), m.get("permalink")])
         time.sleep(1)

@@ -6,6 +6,7 @@ on:
       id: {description: "ID delle bozze separati da spazio", required: true}
       voce: {description: "es. google:it-IT-Chirp3-HD-Puck (vuoto = Puck)", default: ""}
       stile: {description: "cartoon, infografica o bit", default: "cartoon"}
+      breve: {description: "Crea la versione breve (reel_breve.mp4, 7-10 s) per il test A/B", type: boolean, default: false}
   push:
     branches: [claude/project-thread-fkj7dg]
     paths: [voci/reel_richiesta.txt]   # prima riga: voce (vuota = Puck), seconda: ID delle bozze
@@ -28,11 +29,12 @@ jobs:
       - run: |
           if [ -z "$ID" ]; then VOCE=$(sed -n 1p voci/reel_richiesta.txt); ID=$(sed -n 2p voci/reel_richiesta.txt); fi
           if [ -n "$VOCE" ]; then export BIT_VOCE="$VOCE"; fi
-          python run.py reel $ID --voce --stile "${STILE:-cartoon}"
+          python run.py reel $ID --voce --stile "${STILE:-cartoon}" ${BREVE:+--breve}
         env:
           ID: ${{ inputs.id }}
           VOCE: ${{ inputs.voce }}
           STILE: ${{ inputs.stile }}
+          BREVE: ${{ inputs.breve && '1' || '' }}
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
       - run: |

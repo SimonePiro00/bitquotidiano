@@ -5,6 +5,7 @@ on:
     inputs:
       id: {description: "ID della bozza (nome della cartella in drafts/)", required: true}
       storia: {description: "Pubblica anche la storia", type: boolean, default: true}
+      prova: {description: "Test A/B: pubblica solo reel_breve.mp4 come trial reel (a chi non segue)", type: boolean, default: false}
 permissions:
   contents: write
 jobs:
@@ -15,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
-      - run: python run.py publish "${{ inputs.id }}" --conferma ${{ inputs.storia && ' ' || '--senza-storia' }}
+      - run: python run.py publish "${{ inputs.id }}" --conferma ${{ inputs.storia && ' ' || '--senza-storia' }} ${{ inputs.prova && '--prova' || '' }}
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
@@ -23,7 +24,7 @@ jobs:
       - if: always()
         run: |
           git config user.name "pipeline-bot"; git config user.email "bot@users.noreply.github.com"
-          git add drafts && git commit -m "Bozza ${{ inputs.id }} pubblicata" && git push || true
+          git add drafts && git commit -m "Bozza ${{ inputs.id }} pubblicata${{ inputs.prova && ' (trial reel)' || '' }}" && git push || true
       - if: always()
         continue-on-error: true   # l'avviso non deve mai far sembrare fallita una pubblicazione riuscita
         run: python -m pipeline.telegram --esito "${{ inputs.id }}" "${{ job.status }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
