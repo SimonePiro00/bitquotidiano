@@ -141,7 +141,8 @@ def cmd_publish(args):
     salva = lambda: (folder / "bozza.json").write_text(json.dumps(record, ensure_ascii=False, indent=2))
     didascalia_reel = _didascalia_reel(b)
     if fai_post and solo_reel:
-        record["media_id"] = record["reel_id"] = publish_reel(f"{base}/{args.id}/reel.mp4", didascalia_reel, in_griglia=True)
+        record["media_id"] = record["reel_id"] = publish_reel(f"{base}/{args.id}/reel.mp4", didascalia_reel, in_griglia=True,
+                                                            collaboratori=b.get("collaboratori"))
         record["stato"] = "pubblicata"
         salva()
         fai_reel = False

@@ -106,12 +106,15 @@ def publish_story(image_url: str) -> str:
                 return gia
 
 
-def publish_reel(video_url: str, caption: str, in_griglia: bool = False, prova: bool = False) -> str:
+def publish_reel(video_url: str, caption: str, in_griglia: bool = False, prova: bool = False,
+                 collaboratori: list[str] | None = None) -> str:
     """Di norma il Reel va solo nella sezione Reel (share_to_feed=false), per non doppiare il carosello
     nella griglia; nei giorni senza carosello va anche in griglia. I video richiedono più tempo delle immagini.
     prova=True: trial reel, mostrato solo a chi non segue la pagina; se va bene Instagram lo promuove da solo."""
     ig = env("IG_USER_ID", required=True).strip()
     extra = {"trial_params": json.dumps({"graduation_strategy": "SS_PERFORMANCE"})} if prova else {}
+    if collaboratori:   # Reel in collaborazione: compare anche sui loro profili se accettano l'invito (max 3)
+        extra["collaborators"] = json.dumps([c.lstrip("@") for c in collaboratori[:3]])
     container = _post(f"{ig}/media", media_type="REELS", video_url=video_url, caption=caption,
                       share_to_feed="true" if in_griglia or prova else "false", **extra)["id"]
     _wait_ready(container, attempts=72)
