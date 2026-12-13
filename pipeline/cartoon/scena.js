@@ -252,13 +252,13 @@ function aereo(x, y, sc, rot) {
 /** Pillola in alto "Mandalo a ...": visibile dal primo fotogramma, ogni tanto saltella. */
 function pillola(t, alfa = 1) {
   const testo = pulito(S.invio);
-  const size = 46, tw = larghezza(testo, size), w = tw + 130, x = 60, y = 150;
+  const size = 46, spazio = 8, tw = larghezza(testo, size) + spazio * (testo.split(" ").length - 1), w = tw + 130, x = 60, y = 150;
   const ciclo = t % 2.5, salto = ciclo < 0.5 ? Math.sin(ciclo / 0.5 * Math.PI) : 0;
   return `<g opacity="${alfa}" transform="translate(${x} ${y - 14 * salto}) rotate(${-2 * salto} 0 45)">
     <rect x="6" y="10" width="${w}" height="92" rx="46" fill="#000" opacity="0.3"/>
     <rect width="${w}" height="92" rx="46" fill="${C.acc}" stroke="${C.fg}" stroke-width="6"/>
     ${aereo(58, 46, 1.05, -12 + 14 * salto)}
-    <text x="100" y="62" font-size="${size}" font-weight="700" fill="${C.bg}">${esc(testo)}</text>
+    <text x="100" y="62" font-size="${size}" font-weight="700" word-spacing="${spazio}" fill="${C.bg}">${esc(testo)}</text>
   </g>`;
 }
 
