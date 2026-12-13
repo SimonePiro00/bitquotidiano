@@ -118,8 +118,8 @@ def cmd_publish(args):
         sys.exit("Aggiungi --conferma per pubblicare davvero.")
     folder = DRAFTS_DIR / args.id
     record = json.loads((folder / "bozza.json").read_text())
-    if args.prova:
-        return _publish_prova(args.id, folder, record)
+    if args.prova or args.breve:
+        return _publish_prova(args.id, folder, record, trial=args.prova)
     story, reel = folder / "story.jpg", folder / "reel.mp4"
     # Dal 14/11/2026 Simone pubblica SOLO Reel: niente carosello, il Reel prende il posto del post (e la storia lo segue).
     # Il carosello esce solo se la bozza dice esplicitamente "solo_reel": false.
@@ -192,7 +192,7 @@ def _didascalia_reel(b: dict) -> str:
     return f"{_prima_riga(b)}\n\n{b['didascalia']}\n\n{hashtag}"
 
 
-def _publish_prova(id_: str, folder: Path, record: dict):
+def _publish_prova(id_: str, folder: Path, record: dict, trial: bool = True):
     """Test A/B (dal 13/12/2026): pubblica reel_breve.mp4 come trial reel, mostrato solo a chi non segue
     la pagina e non visibile sul profilo. Se va bene Instagram lo "promuove" da solo (SS_PERFORMANCE)."""
     from pipeline.publish import publish_reel
@@ -200,13 +200,14 @@ def _publish_prova(id_: str, folder: Path, record: dict):
     breve = folder / "reel_breve.mp4"
     if not breve.exists():
         sys.exit("Manca reel_breve.mp4: crealo prima con 'Crea Reel con voce' e la casella 'breve'.")
+    # I trial reel richiedono almeno 200 follower: sotto, il breve esce come Reel normale (--breve).
     if record.get("reel_prova_id"):
-        sys.exit(f"Trial reel già pubblicato ({record['reel_prova_id']}).")
+        sys.exit(f"Reel breve già pubblicato ({record['reel_prova_id']}).")
     base = env("PUBLIC_IMAGE_BASE_URL", required=True).rstrip("/")
     _attendi_pages([breve], [f"{base}/{id_}/{breve.name}"])
-    record["reel_prova_id"] = publish_reel(f"{base}/{id_}/{breve.name}", _didascalia_reel(record["bozza"]), prova=True)
+    record["reel_prova_id"] = publish_reel(f"{base}/{id_}/{breve.name}", _didascalia_reel(record["bozza"]), in_griglia=True, prova=trial)
     (folder / "bozza.json").write_text(json.dumps(record, ensure_ascii=False, indent=2))
-    print(f"Trial reel pubblicato: {record['reel_prova_id']}")
+    print(f"Reel breve pubblicato{' (trial)' if trial else ''}: {record['reel_prova_id']}")
 
 
 def cmd_reel(args):
@@ -276,7 +277,7 @@ def main():
     c = sub.add_parser("check"); c.add_argument("--backfill", type=int, default=0); c.add_argument("--rigenera", default=""); c.set_defaults(fn=cmd_check)
     pn = sub.add_parser("piano"); pn.add_argument("--giorni", type=int, default=1); pn.add_argument("--data", default=""); pn.add_argument("--rigenera", action="store_true"); pn.set_defaults(fn=cmd_piano)
     sub.add_parser("list").set_defaults(fn=cmd_list)
-    pb = sub.add_parser("publish"); pb.add_argument("id"); pb.add_argument("--conferma", action="store_true"); pb.add_argument("--senza-storia", action="store_true"); pb.add_argument("--senza-reel", action="store_true"); pb.add_argument("--prova", action="store_true", help="pubblica reel_breve.mp4 come trial reel"); pb.set_defaults(fn=cmd_publish)
+    pb = sub.add_parser("publish"); pb.add_argument("id"); pb.add_argument("--conferma", action="store_true"); pb.add_argument("--senza-storia", action="store_true"); pb.add_argument("--senza-reel", action="store_true"); pb.add_argument("--prova", action="store_true", help="pubblica reel_breve.mp4 come trial reel (serve >= 200 follower)"); pb.add_argument("--breve", action="store_true", help="pubblica reel_breve.mp4 come Reel normale"); pb.set_defaults(fn=cmd_publish)
     lg = sub.add_parser("leggi"); lg.add_argument("link"); lg.add_argument("--account", default="technologybrief"); lg.set_defaults(fn=cmd_leggi)
     gi = sub.add_parser("giornaliero"); gi.set_defaults(fn=cmd_giornaliero)
     an = sub.add_parser("analisi"); an.add_argument("--dal", required=True); an.add_argument("--al", required=True); an.set_defaults(fn=cmd_analisi)

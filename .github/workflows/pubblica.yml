@@ -5,7 +5,8 @@ on:
     inputs:
       id: {description: "ID della bozza (nome della cartella in drafts/)", required: true}
       storia: {description: "Pubblica anche la storia", type: boolean, default: true}
-      prova: {description: "Test A/B: pubblica solo reel_breve.mp4 come trial reel (a chi non segue)", type: boolean, default: false}
+      prova: {description: "Test A/B: pubblica solo reel_breve.mp4 come trial reel (serve almeno 200 follower)", type: boolean, default: false}
+      breve: {description: "Pubblica solo reel_breve.mp4 come Reel normale", type: boolean, default: false}
 permissions:
   contents: write
 jobs:
@@ -16,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
-      - run: python run.py publish "${{ inputs.id }}" --conferma ${{ inputs.storia && ' ' || '--senza-storia' }} ${{ inputs.prova && '--prova' || '' }}
+      - run: python run.py publish "${{ inputs.id }}" --conferma ${{ inputs.storia && ' ' || '--senza-storia' }} ${{ inputs.prova && '--prova' || '' }} ${{ inputs.breve && '--breve' || '' }}
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
