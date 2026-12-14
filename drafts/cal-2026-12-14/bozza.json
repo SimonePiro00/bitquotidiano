@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #27: il finto avviso di iCloud pieno",
@@ -64,5 +64,7 @@
     },
     "prima_riga": "Truffa SMS iCloud: spazio pieno e foto cancellate",
     "reel_pillola": "Scrivi V se è vero, F se è falso"
-  }
+  },
+  "media_id": "17929492650450514",
+  "reel_id": "17929492650450514"
 }
