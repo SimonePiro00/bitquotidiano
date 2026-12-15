@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #28: il finto bonifico UniCredit da bloccare",
@@ -63,5 +63,7 @@
     },
     "prima_riga": "Truffa SMS UniCredit: il finto bonifico in uscita",
     "reel_pillola": "Scrivi V se è vero, F se è falso"
-  }
+  },
+  "media_id": "18422801404086205",
+  "reel_id": "18422801404086205"
 }
