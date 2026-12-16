@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #29: il finto pacco DHL fermo in dogana",
@@ -64,5 +64,7 @@
     },
     "prima_riga": "Truffa SMS DHL: pacco fermo in dogana e dazi da pagare",
     "reel_pillola": "Scrivi V se è vero, F se è falso"
-  }
+  },
+  "media_id": "18092310860299402",
+  "reel_id": "18092310860299402"
 }
