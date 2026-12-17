@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #30: la finta convocazione della Polizia",
@@ -65,5 +65,7 @@
     },
     "prima_riga": "Truffa SMS Polizia di Stato: la finta convocazione per reato",
     "reel_pillola": "Scrivi V se è vero, F se è falso"
-  }
+  },
+  "media_id": "17901530985683998",
+  "reel_id": "17901530985683998"
 }
