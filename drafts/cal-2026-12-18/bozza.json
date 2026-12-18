@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #31: il finto rimborso dell'app IO",
@@ -65,5 +65,7 @@
     },
     "prima_riga": "Truffa SMS app IO: il finto rimborso da ricevere",
     "reel_pillola": "Scrivi V se è vero, F se è falso"
-  }
+  },
+  "media_id": "18136704397837729",
+  "reel_id": "18136704397837729"
 }
