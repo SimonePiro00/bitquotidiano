@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #32: la finta vincita della Lotteria Italia",
@@ -65,5 +65,7 @@
     },
     "prima_riga": "Truffa SMS Lotteria Italia: la finta vincita da ritirare",
     "reel_pillola": "Scrivi V se è vero, F se è falso"
-  }
+  },
+  "media_id": "18000153615098582",
+  "reel_id": "18000153615098582"
 }
