@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #33: il finto Spotify Premium sospeso",
@@ -63,5 +63,7 @@
     },
     "prima_riga": "Truffa SMS Spotify: abbonamento Premium sospeso",
     "reel_pillola": "Scrivi V se è vero, F se è falso"
-  }
+  },
+  "media_id": "18151592065573421",
+  "reel_id": "18151592065573421"
 }
