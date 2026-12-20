@@ -1,0 +1,135 @@
+{
+  "periodo": [
+    "2026-12-14",
+    "2026-12-20"
+  ],
+  "profilo": {
+    "id": "17841419448745802",
+    "followers_count": 3,
+    "media_count": 36,
+    "username": "bitquotidiano.it"
+  },
+  "account": {
+    "reach": {
+      "value": 397
+    },
+    "follows_and_unfollows": null,
+    "profile_views": {
+      "value": 0
+    }
+  },
+  "post": [
+    {
+      "id": "17929492650450514",
+      "data": "2026-12-14T19:01:48+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/Dg8KBqRPRA-/",
+      "titolo": "Truffa SMS iCloud: spazio pieno e foto cancellate",
+      "reach": 35,
+      "views": 46,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3844,
+      "ig_reels_video_view_total_time": 157637
+    },
+    {
+      "id": "18422801404086205",
+      "data": "2026-12-15T19:02:33+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/Dg-u6CQu4Bc/",
+      "titolo": "Truffa SMS UniCredit: il finto bonifico in uscita",
+      "reach": 102,
+      "views": 114,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 5013,
+      "ig_reels_video_view_total_time": 526375
+    },
+    {
+      "id": "18092310860299402",
+      "data": "2026-12-16T19:01:51+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhBTn4gySSp/",
+      "titolo": "Truffa SMS DHL: pacco fermo in dogana e dazi da pagare",
+      "reach": 13,
+      "views": 16,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3751,
+      "ig_reels_video_view_total_time": 60030
+    },
+    {
+      "id": "17901530985683998",
+      "data": "2026-12-17T19:01:52+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhD4ae_tc_0/",
+      "titolo": "Truffa SMS Polizia di Stato: la finta convocazione per reato",
+      "reach": 129,
+      "views": 144,
+      "saved": 1,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 5079,
+      "ig_reels_video_view_total_time": 665469
+    },
+    {
+      "id": "18136704397837729",
+      "data": "2026-12-18T19:01:59+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhGdOnMSmSd/",
+      "titolo": "Truffa SMS app IO: il finto rimborso da ricevere",
+      "reach": 38,
+      "views": 41,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 2,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 3664,
+      "ig_reels_video_view_total_time": 146599
+    },
+    {
+      "id": "18000153615098582",
+      "data": "2026-12-19T19:02:10+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhJCCayB6tq/",
+      "titolo": "Truffa SMS Lotteria Italia: la finta vincita da ritirare",
+      "reach": 104,
+      "views": 116,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4233,
+      "ig_reels_video_view_total_time": 440322
+    },
+    {
+      "id": "18151592065573421",
+      "data": "2026-12-20T19:02:00+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhLm0o2zHXq/",
+      "titolo": "Truffa SMS Spotify: abbonamento Premium sospeso",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+    }
+  ]
+}
