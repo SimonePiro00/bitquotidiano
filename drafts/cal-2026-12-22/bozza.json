@@ -1,0 +1,69 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #34: la finta cartella dell'Agenzia Entrate-Riscossione",
+    "slides": [
+      {
+        "titolo": "la finta cartella dell'Agenzia Entrate-Riscossione",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Le cartelle non arrivano per SMS. E nessuno pignora in 48 ore. Le cartelle vere le controlli nell'area riservata.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha paura delle tasse",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Hai una cartella non pagata, paga entro 48 ore\" 📄 Sembra l'Agenzia delle Entrate-Riscossione. È una truffa.\n\nUsa la paura del pignoramento per farti pagare subito da un link: i soldi e i dati della carta finiscono ai truffatori.\n\nCome difendersi: le cartelle vere arrivano per raccomandata o PEC. Puoi controllare la tua situazione nell'area riservata del sito dell'Agenzia delle Entrate-Riscossione, entrando con SPID o CIE.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi ha paura delle tasse.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "agenziaentrate",
+      "cartella",
+      "tasse",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Agenzia Entrate-Riscossione: avvisi su SMS ed email falsi"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #34 · la finta cartella esattoriale",
+    "reel_punti": [
+      "Falso! Le cartelle non arrivano per SMS",
+      "E nessuno pignora in 48 ore",
+      "Le cartelle vere le controlli nell'area riservata"
+    ],
+    "reel_icone": [
+      "avviso",
+      "avviso",
+      "stop",
+      "lucchetto"
+    ],
+    "invio": "*Mandalo* a chi ha paura delle tasse",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Agenzia Entrate-Riscossione",
+      "apertura": "Nuovo messaggio dall'Agenzia delle Entrate Riscossione.",
+      "testo": "Hai una cartella di 312,40 € non pagata. Paga entro 48 ore per evitare il pignoramento.",
+      "link": "ader-pagamenti.com",
+      "voce": "Hai una cartella di trecentododici euro e quaranta non pagata. Paga entro quarantotto ore per evitare il pignoramento."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "martedì 22 dicembre"
+    },
+    "reel_pillola": "Scrivi V se è vero, F se è falso",
+    "prima_riga": "Truffa SMS Agenzia Entrate-Riscossione: la finta cartella da pagare"
+  }
+}

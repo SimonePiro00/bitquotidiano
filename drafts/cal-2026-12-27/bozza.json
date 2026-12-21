@@ -1,0 +1,69 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #39: la finta TARI del Comune non pagata",
+    "slides": [
+      {
+        "titolo": "la finta TARI del Comune non pagata",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Il Comune non chiede la TARI per SMS. E quel link non è del Comune né di pagoPA. Controlla sul sito del tuo Comune.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi paga le bollette di casa",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Risulta non pagata la TARI 2026, paga ora\" 🗑️ Sembra il tuo Comune. È una truffa.\n\nTutti pagano la tassa sui rifiuti, quindi sembra credibile: ma il link porta a un finto sito di pagamento che ti ruba i dati della carta.\n\nCome difendersi: gli avvisi TARI veri arrivano per posta, PEC o nell'app IO. Controlla sempre sul sito ufficiale del tuo Comune.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi paga le bollette di casa.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "tari",
+      "comune",
+      "tasse",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "ANCI / Comuni: avvisi su finti SMS TARI"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #39 · la finta TARI",
+    "reel_punti": [
+      "Falso! Il Comune non chiede la TARI per SMS",
+      "E quel link non è del Comune né di pagoPA",
+      "Controlla sul sito del tuo Comune"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "link",
+      "stop"
+    ],
+    "invio": "*Mandalo* a chi paga le bollette di casa",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Comune - Tributi",
+      "apertura": "Nuovo messaggio dall'ufficio tributi del Comune.",
+      "testo": "Risulta non pagata la TARI 2026 di 186,50 €. Paga ora per evitare la sanzione.",
+      "link": "comune-tributi-pagopa.com",
+      "voce": "Risulta non pagata la Tari duemilaventisei di centottantasei euro e cinquanta. Paga ora per evitare la sanzione."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "domenica 27 dicembre"
+    },
+    "reel_pillola": "Scrivi V se è vero, F se è falso",
+    "prima_riga": "Truffa SMS TARI: la finta tassa rifiuti del Comune non pagata"
+  }
+}

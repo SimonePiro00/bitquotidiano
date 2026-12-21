@@ -1,0 +1,68 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #36: i finti giga gratis di Natale WindTre",
+    "slides": [
+      {
+        "titolo": "i finti giga gratis di Natale WindTre",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! WindTre non regala giga con un link. Il link ti chiede i dati della carta. Le offerte vere sono solo nell'app WindTre.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi finisce sempre i giga",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Buon Natale! Hai 100 GB in regalo\" 🎁 Sembra WindTre. È una truffa.\n\nIl regalo è un'esca: per \"attivarlo\" ti chiedono i dati della carta, e poi partono addebiti che non hai mai voluto.\n\nCome difendersi: le promozioni vere le trovi solo nell'app o sul sito ufficiale dell'operatore. Un regalo non chiede mai i dati della carta.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi finisce sempre i giga.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "windtre",
+      "natale",
+      "giga",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "WindTre: avvisi su SMS truffa"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #36 · i finti giga WindTre",
+    "reel_punti": [
+      "Falso! WindTre non regala giga con un link",
+      "Il link ti chiede i dati della carta",
+      "Le offerte vere sono solo nell'app WindTre"
+    ],
+    "reel_icone": [
+      "soldi",
+      "soldi",
+      "carta",
+      "telefono"
+    ],
+    "invio": "*Mandalo* a chi finisce sempre i giga",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "WindTre",
+      "testo": "Buon Natale! Hai 100 GB in regalo. Attivali entro oggi dal link.",
+      "link": "windtre-regalo-natale.com",
+      "voce": "Buon Natale! Hai cento giga in regalo. Attivali entro oggi dal link."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "giovedì 24 dicembre"
+    },
+    "reel_pillola": "Scrivi V se è vero, F se è falso",
+    "prima_riga": "Truffa SMS WindTre: i finti giga gratis di Natale"
+  }
+}
