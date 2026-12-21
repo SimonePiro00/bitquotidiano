@@ -1,0 +1,67 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #40: il finto Telepass sospeso",
+    "slides": [
+      {
+        "titolo": "il finto Telepass sospeso",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Telepass non sospende per SMS. E il link ti ruba i dati della carta. Controlla solo nell'app Telepass.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi viaggia in autostrada per Natale",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo Telepass è sospeso, aggiorna il pagamento\" 🚗 Sembra Telepass. È una truffa.\n\nArriva proprio quando tutti partono per le feste: il link porta a una pagina copiata che ti chiede i dati della carta.\n\nCome difendersi: lo stato del tuo Telepass lo vedi solo nell'app o sul sito ufficiale, entrando tu. Non pagare mai da un link in un SMS.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi viaggia in autostrada per Natale.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "telepass",
+      "autostrada",
+      "natale",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Telepass: avvisi su SMS ed email truffa"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #40 · il finto Telepass",
+    "reel_punti": [
+      "Falso! Telepass non sospende per SMS",
+      "E il link ti ruba i dati della carta",
+      "Controlla solo nell'app Telepass"
+    ],
+    "reel_icone": [
+      "avviso",
+      "avviso",
+      "carta",
+      "telefono"
+    ],
+    "invio": "*Mandalo* a chi parte in macchina per Natale",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Telepass",
+      "testo": "Il tuo Telepass è stato sospeso per un pagamento non riuscito. Aggiorna i dati per riattivarlo.",
+      "link": "telepass-riattiva.com"
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "lunedì 21 dicembre"
+    },
+    "reel_pillola": "Scrivi V se è vero, F se è falso",
+    "prima_riga": "Truffa SMS Telepass: dispositivo sospeso per pagamento non riuscito"
+  }
+}
