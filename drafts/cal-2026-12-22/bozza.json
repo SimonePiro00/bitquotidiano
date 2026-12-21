@@ -11,7 +11,7 @@
       },
       {
         "titolo": "In breve",
-        "testo": "Falso! Le cartelle non arrivano per SMS. E nessuno pignora in 48 ore. Le cartelle vere le controlli nell'area riservata.",
+        "testo": "Falso! Le cartelle non arrivano per SMS. E nessuno pignora in 48 ore. Controlla nell'area riservata del sito.",
         "illustrazione": null
       },
       {
@@ -39,7 +39,7 @@
     "reel_punti": [
       "Falso! Le cartelle non arrivano per SMS",
       "E nessuno pignora in 48 ore",
-      "Le cartelle vere le controlli nell'area riservata"
+      "Controlla nell'area riservata del sito"
     ],
     "reel_icone": [
       "avviso",
