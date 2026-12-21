@@ -1,0 +1,69 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #38: il finto accertamento della Guardia di Finanza",
+    "slides": [
+      {
+        "titolo": "il finto accertamento della Guardia di Finanza",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! La Finanza non notifica per SMS. Ti spaventa per farti cliccare e pagare. Nel dubbio chiama tu il 117.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi si spaventa facilmente",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"È stato aperto un accertamento a tuo carico\" 🚨 Sembra la Guardia di Finanza. È una truffa.\n\nUsa la paura per farti agire senza pensare: la \"notifica\" ti chiede i dati personali e poi un pagamento per chiudere la pratica.\n\nCome difendersi: gli atti veri arrivano per raccomandata, PEC o notifica ufficiale, mai con un link in un SMS. Nel dubbio chiama il 117.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi si spaventa facilmente.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "guardiadifinanza",
+      "accertamento",
+      "phishing",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Guardia di Finanza: avvisi su comunicazioni false, numero 117"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #38 · il finto accertamento GdF",
+    "reel_punti": [
+      "Falso! La Finanza non notifica per SMS",
+      "Ti spaventa per farti cliccare e pagare",
+      "Nel dubbio chiama tu il 117"
+    ],
+    "reel_icone": [
+      "avviso",
+      "avviso",
+      "soldi",
+      "telefono"
+    ],
+    "invio": "*Mandalo* a chi si spaventa facilmente",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Guardia di Finanza",
+      "apertura": "Nuovo messaggio dalla Guardia di Finanza.",
+      "testo": "È stato aperto un accertamento a tuo carico. Scarica la notifica entro 24 ore.",
+      "link": "gdf-notifiche.com",
+      "voce": "È stato aperto un accertamento a tuo carico. Scarica la notifica entro ventiquattro ore."
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "sabato 26 dicembre"
+    },
+    "reel_pillola": "Scrivi V se è vero, F se è falso",
+    "prima_riga": "Truffa SMS Guardia di Finanza: il finto accertamento fiscale"
+  }
+}

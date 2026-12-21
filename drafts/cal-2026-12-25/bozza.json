@@ -1,0 +1,68 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #37: il finto Disney+ \"pagamento rifiutato\"",
+    "slides": [
+      {
+        "titolo": "il finto Disney+ \"pagamento rifiutato\"",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! Guarda il link: non è di Disney. La pagina copiata ti ruba la carta. Controlla l'abbonamento solo nell'app.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi passa il Natale sul divano",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Il tuo pagamento è stato rifiutato, aggiorna la carta\" 🎬 Sembra Disney+. È una truffa.\n\nArriva proprio quando tutti guardano film a casa: la pagina è uguale a quella vera, ma i dati della carta vanno ai truffatori.\n\nCome difendersi: lo stato dell'abbonamento lo vedi solo nell'app o sul sito ufficiale, entrando tu. Non aggiornare mai la carta da un link in un SMS.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi passa il Natale sul divano.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "disneyplus",
+      "streaming",
+      "natale",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Disney+ Help Center: phishing"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #37 · il finto Disney+",
+    "reel_punti": [
+      "Falso! Guarda il link: non è di Disney",
+      "La pagina copiata ti ruba la carta",
+      "Controlla l'abbonamento solo nell'app"
+    ],
+    "reel_icone": [
+      "avviso",
+      "link",
+      "carta",
+      "telefono"
+    ],
+    "invio": "*Mandalo* a chi passa il Natale sul divano",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Disney+",
+      "apertura": "Nuovo messaggio da Disney Plus.",
+      "testo": "Il tuo pagamento è stato rifiutato. Aggiorna la carta o il tuo account verrà sospeso.",
+      "link": "disneyplus-account-it.com"
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "venerdì 25 dicembre"
+    },
+    "reel_pillola": "Scrivi V se è vero, F se è falso",
+    "prima_riga": "Truffa SMS Disney+: pagamento rifiutato e account sospeso"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "stato": "in_attesa",
+  "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
+  "bozza": {
+    "argomento": "Truffa #35: il finto accesso anomalo di Intesa Sanpaolo",
+    "slides": [
+      {
+        "titolo": "il finto accesso anomalo di Intesa Sanpaolo",
+        "testo": "",
+        "illustrazione": null
+      },
+      {
+        "titolo": "In breve",
+        "testo": "Falso! La banca non ti manda link così. Il sito copiato ti ruba le credenziali. Controlla solo dall'app della banca.",
+        "illustrazione": null
+      },
+      {
+        "titolo": "Mandalo a chi ha il conto in Intesa",
+        "testo": "Segui la pagina per non farti fregare!",
+        "illustrazione": null
+      }
+    ],
+    "didascalia": "\"Accesso anomalo al tuo conto, verifica la tua identità\" 🏦 Sembra Intesa Sanpaolo. È una truffa.\n\nIl link porta a una pagina identica a quella della banca: le credenziali e i codici che inserisci servono ai truffatori per svuotarti il conto.\n\nCome difendersi: non aprire link da SMS della banca. Entra solo dall'app ufficiale o chiama il numero sul retro della carta.\n\n💬 Secondo te? Scrivi V se è vero, F se è falso.\n📤 Mandalo a chi ha il conto in Intesa.\n\nSegui la pagina per non farti fregare.",
+    "hashtag": [
+      "truffe",
+      "intesasanpaolo",
+      "banca",
+      "phishing",
+      "sms",
+      "sicurezza",
+      "bitquotidiano"
+    ],
+    "infografica": null,
+    "da_verificare": [
+      "Intesa Sanpaolo: pagina sicurezza e phishing"
+    ],
+    "gancio": "*Vero o falso?*",
+    "reel_titolo": "Truffa #35 · il finto accesso Intesa",
+    "reel_punti": [
+      "Falso! La banca non ti manda link così",
+      "Il sito copiato ti ruba le credenziali",
+      "Controlla solo dall'app della banca"
+    ],
+    "reel_icone": [
+      "lucchetto",
+      "lucchetto",
+      "link",
+      "telefono"
+    ],
+    "invio": "*Mandalo* a chi ha il conto in Intesa",
+    "annuncio": "",
+    "solo_reel": true,
+    "reel_stile": "palco",
+    "reel_segui": "E segui la pagina per non farti fregare!",
+    "reel_sms": {
+      "mittente": "Intesa Sanpaolo",
+      "testo": "Abbiamo rilevato un accesso anomalo al tuo conto. Verifica subito la tua identità.",
+      "link": "intesa-verifica-accesso.com"
+    },
+    "reel_blocco": {
+      "ora": "20:00",
+      "data": "mercoledì 23 dicembre"
+    },
+    "reel_pillola": "Scrivi V se è vero, F se è falso",
+    "prima_riga": "Truffa SMS Intesa Sanpaolo: accesso anomalo al conto"
+  }
+}
