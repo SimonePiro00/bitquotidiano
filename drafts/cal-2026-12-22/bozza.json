@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #34: la finta cartella dell'Agenzia Entrate-Riscossione",
@@ -65,5 +65,7 @@
     },
     "reel_pillola": "Scrivi V se è vero, F se è falso",
     "prima_riga": "Truffa SMS Agenzia Entrate-Riscossione: la finta cartella da pagare"
-  }
+  },
+  "media_id": "18118731409842978",
+  "reel_id": "18118731409842978"
 }
