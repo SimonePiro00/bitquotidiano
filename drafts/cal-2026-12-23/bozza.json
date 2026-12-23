@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #35: il finto accesso anomalo di Intesa Sanpaolo",
@@ -63,5 +63,7 @@
     },
     "reel_pillola": "Scrivi V se è vero, F se è falso",
     "prima_riga": "Truffa SMS Intesa Sanpaolo: accesso anomalo al conto"
-  }
+  },
+  "media_id": "18159862960530585",
+  "reel_id": "18159862960530585"
 }
