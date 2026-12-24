@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #36: i finti giga gratis di Natale WindTre",
@@ -64,5 +64,7 @@
     },
     "reel_pillola": "Scrivi V se è vero, F se è falso",
     "prima_riga": "Truffa SMS WindTre: i finti giga gratis di Natale"
-  }
+  },
+  "media_id": "18677367181001296",
+  "reel_id": "18677367181001296"
 }
