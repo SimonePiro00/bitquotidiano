@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #37: il finto Disney+ \"pagamento rifiutato\"",
@@ -64,5 +64,7 @@
     },
     "reel_pillola": "Scrivi V se è vero, F se è falso",
     "prima_riga": "Truffa SMS Disney+: pagamento rifiutato e account sospeso"
-  }
+  },
+  "media_id": "18118751186157595",
+  "reel_id": "18118751186157595"
 }
