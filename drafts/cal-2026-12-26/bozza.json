@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #38: il finto accertamento della Guardia di Finanza",
@@ -65,5 +65,7 @@
     },
     "reel_pillola": "Scrivi V se è vero, F se è falso",
     "prima_riga": "Truffa SMS Guardia di Finanza: il finto accertamento fiscale"
-  }
+  },
+  "media_id": "18108158372655958",
+  "reel_id": "18108158372655958"
 }
