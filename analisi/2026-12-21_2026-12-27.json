@@ -1,0 +1,135 @@
+{
+  "periodo": [
+    "2026-12-21",
+    "2026-12-27"
+  ],
+  "profilo": {
+    "id": "17841419448745802",
+    "followers_count": 3,
+    "media_count": 43,
+    "username": "bitquotidiano.it"
+  },
+  "account": {
+    "reach": {
+      "value": 454
+    },
+    "follows_and_unfollows": null,
+    "profile_views": {
+      "value": 0
+    }
+  },
+  "post": [
+    {
+      "id": "18036002528912451",
+      "data": "2026-12-21T18:53:28+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhOKmj3Rzv1/",
+      "titolo": "Truffa SMS Telepass: dispositivo sospeso per pagamento non riuscito",
+      "reach": 101,
+      "views": 108,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3276,
+      "ig_reels_video_view_total_time": 344014
+    },
+    {
+      "id": "18118731409842978",
+      "data": "2026-12-22T19:02:23+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhQwdJuMn07/",
+      "titolo": "Truffa SMS Agenzia Entrate-Riscossione: la finta cartella da pagare",
+      "reach": 29,
+      "views": 29,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3856,
+      "ig_reels_video_view_total_time": 115684
+    },
+    {
+      "id": "18159862960530585",
+      "data": "2026-12-23T19:02:07+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhTVOigTp5p/",
+      "titolo": "Truffa SMS Intesa Sanpaolo: accesso anomalo al conto",
+      "reach": 25,
+      "views": 29,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3325,
+      "ig_reels_video_view_total_time": 89789
+    },
+    {
+      "id": "18677367181001296",
+      "data": "2026-12-24T19:02:09+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhV6BLjv3U1/",
+      "titolo": "Truffa SMS WindTre: i finti giga gratis di Natale",
+      "reach": 90,
+      "views": 93,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 5073,
+      "ig_reels_video_view_total_time": 451536
+    },
+    {
+      "id": "18118751186157595",
+      "data": "2026-12-25T19:02:20+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhYe1VxNxWV/",
+      "titolo": "Truffa SMS Disney+: pagamento rifiutato e account sospeso",
+      "reach": 103,
+      "views": 110,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3142,
+      "ig_reels_video_view_total_time": 320585
+    },
+    {
+      "id": "18108158372655958",
+      "data": "2026-12-26T19:02:12+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhbDnxpvXuG/",
+      "titolo": "Truffa SMS Guardia di Finanza: il finto accertamento fiscale",
+      "reach": 107,
+      "views": 121,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4080,
+      "ig_reels_video_view_total_time": 440745
+    },
+    {
+      "id": "17894366745477895",
+      "data": "2026-12-27T19:02:32+0000",
+      "tipo": "VIDEO",
+      "link": "https://www.instagram.com/reel/DhdocGpCJV5/",
+      "titolo": "Truffa SMS TARI: la finta tassa rifiuti del Comune non pagata",
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+    }
+  ]
+}
