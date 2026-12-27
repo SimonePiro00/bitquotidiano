@@ -1,5 +1,5 @@
 {
-  "stato": "in_attesa",
+  "stato": "pubblicata",
   "fonte": "calendario editoriale (bozza scritta a mano, solo Reel)",
   "bozza": {
     "argomento": "Truffa #39: la finta TARI del Comune non pagata",
@@ -65,5 +65,7 @@
     },
     "reel_pillola": "Scrivi V se è vero, F se è falso",
     "prima_riga": "Truffa SMS TARI: la finta tassa rifiuti del Comune non pagata"
-  }
+  },
+  "media_id": "17894366745477895",
+  "reel_id": "17894366745477895"
 }
